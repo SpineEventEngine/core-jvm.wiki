@@ -14,3 +14,7 @@ where:
 4. To start the local Datastore Server on Windows, execute:  
 `<gcd> start --testing spine`  
 NOTE: this is required while this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is not fixed.
+
+See for details:
+
+[Using the GCD tool](https://cloud.google.com/datastore/docs/tools/)
