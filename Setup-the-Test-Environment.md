@@ -4,7 +4,7 @@ To use our code working with GAE local Datastore in your tests, do the following
 
 1. Download the [GCD tool](https://cloud.google.com/datastore/docs/downloads) and unzip it.  
 
-2. Set the `GCD_HOME `environment variable to the path to the GCD tool root directory.  
+2. Set the `GCD_HOME` OS environment variable to the path to the GCD tool root directory.  
 
 3. Open the console, go to the GCD tool root directory and execute this command:  
 `<gcd> create -d spine-local-dataset spine`  
