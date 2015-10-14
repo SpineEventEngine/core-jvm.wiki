@@ -1,20 +1,30 @@
 ## Setup the Test Environment
 
-To use our code working with GAE local Datastore in your tests, do the following steps:
+To use our code working with GAE local Datastore in your tests, please perform the following steps:
 
 1. Download the [GCD tool](https://cloud.google.com/datastore/docs/downloads) and unzip it.  
 
 2. Set the `GCD_HOME` OS environment variable to the path to the GCD tool root directory.  
 
-3. Open the console, go to the GCD tool root directory and execute this command:  
-`<gcd> create -d spine-local-dataset spine`  
-where:  
-`<gcd>` is `gcd.sh` on Linux or Mac OS and `gcd` on Windows.
+3. Open the console, go to the GCD tool root directory. Then execute the following command
 
-4. To start the local Datastore Server on Windows, execute:  
-`<gcd> start --testing spine`  
-NOTE: this is required while this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is not fixed.
+###### for Linux or Mac OS X:
+```
+gcd.sh create -d spine-local-dataset spine
+````  
 
-See for details:
+###### for Windows:
+```
+gcd create -d spine-local-dataset spine
+````  
 
-[Using the GCD tool](https://cloud.google.com/datastore/docs/tools/)
+#### For Windows: start Local Datastore Server
+To run tests under Windows it is required to start the local Datastore Server manually, until this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is fixed. To start the local Datastore Server, please run the following command:
+
+```
+gcd start --testing spine
+```  
+
+
+#### See Also
+* [Using the GCD tool](https://cloud.google.com/datastore/docs/tools/)
