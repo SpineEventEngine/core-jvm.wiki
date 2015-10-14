@@ -10,20 +10,22 @@ To use our code working with GAE local Datastore in your tests, please perform t
 
 ###### for Linux or Mac OS X:
 ```
-gcd.sh create -d spine-local-dataset spine
+gcd.sh create -d spine-local-dataset my-project
 ````  
 
 ###### for Windows:
 ```
-gcd create -d spine-local-dataset spine
+gcd create -d spine-local-dataset my-project
 ````  
+Where `my-project` is your local project directory.
 
 #### For Windows: start Local Datastore Server
 To run tests under Windows it is required to start the local Datastore Server manually, until this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is fixed. To start the local Datastore Server, please run the following command:
 
 ```
-gcd start --testing spine
+gcd start --testing my-project
 ```  
+Where `my-project` is your local project directory.
 
 
 #### See Also
