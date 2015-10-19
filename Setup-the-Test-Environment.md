@@ -1,6 +1,6 @@
-## Setup the Test Environment
+## Setup the GAE Local Datastore Environment
 
-To use our code working with GAE local Datastore in your tests, please perform the following steps:
+To run the sample on GAE local Datastore or use our code working with the Datastore in your tests, please perform the following steps:
 
 1. Download the [GCD tool](https://cloud.google.com/datastore/docs/downloads) and unzip it.  
 
