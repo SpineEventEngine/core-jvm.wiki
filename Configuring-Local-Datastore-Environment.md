@@ -16,7 +16,8 @@ gcd.sh create -d spine-local-dataset my-project
 ```
 gcd create -d spine-local-dataset my-project
 ````  
-Where `my-project` is your local project directory.
+Where `my-project` is your local project directory.  
+You can also set the `GAE_DATASET_ID` environment variable to your custom dataset name and use it instead of `spine-local-dataset` in this command.
 
 #### For Windows: start Local Datastore Server
 To run tests under Windows it is required to start the local Datastore Server manually, until this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is fixed. To start the local Datastore Server, please run the following command:
