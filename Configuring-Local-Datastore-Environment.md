@@ -9,7 +9,7 @@ To run the sample on a local installation of Google Cloud Datastore, or to use i
 
 ###### for Linux or Mac OS X:
 ```
-gcd.sh create -d spine-local-dataset my-project
+./gcd.sh create -d spine-local-dataset my-project
 ````  
 
 ###### for Windows:
