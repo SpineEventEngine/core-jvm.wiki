@@ -19,12 +19,20 @@ gcd create -d spine-local-dataset my-project
 Where `my-project` is your local project directory.  
 You can also pass [DatastoreOptions](https://cloud.google.com/datastore/docs/apis/javadoc/com/google/api/services/datastore/client/DatastoreOptions) with a custom dataset name to `LocalDatastoreStorageFactory.newInstance(DatastoreOptions)` method and use this name instead of `spine-local-dataset` in this command.
 
-#### For Windows: start Local Datastore Server
-To run tests under Windows, it is required to start the local Datastore Server manually, until this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is fixed. To start the local Datastore Server, please run the following command:
+#### Temporarily: start Local Datastore Server
+To run tests, it is required to start the local Datastore Server manually, until this [issue](https://code.google.com/p/google-cloud-platform/issues/detail?id=10&thanks=10&ts=1443682670) is fixed and this [fix](https://github.com/GoogleCloudPlatform/google-cloud-datastore/commit/a077c5b4d6fa2826fd6c376b692686894b719fd9) is added to the next library release.  
+To start the local Datastore Server, please run the following command:
 
+###### for Linux or Mac OS X:
+```
+./gcd.sh start --testing my-project
+````  
+
+###### for Windows:
 ```
 gcd start --testing my-project
-```  
+```` 
+
 Where `my-project` is your local project directory.
 
 
