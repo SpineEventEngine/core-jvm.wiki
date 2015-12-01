@@ -1,24 +1,22 @@
-
-
 ### Configure `.proto` File Type
 
 You can create custom file types to enable parsing these files in the editor by defining highlighting schemes for keywords, comments, numbers, etc.  
 To enable IntelliJ IDEA to decide how to treat a `.proto` file, you need to:  
 
 1. Download a [configuration file](https://github.com/SpineEventEngine/core-java/blob/master/.idea/filetypes/Google%20Protobuf.xml).  
-2. Move it to Intellij IDEA [config directory](https://www.jetbrains.com/idea/help/directories-used-by-intellij-idea-to-store-settings-caches-plugins-and-logs.html):
+2. Move it to IntelliJ IDEA [config directory](https://www.jetbrains.com/idea/help/directories-used-by-intellij-idea-to-store-settings-caches-plugins-and-logs.html) and restart it.
 
-###### for Windows:
+###### For Windows:
 ````
 <SYSTEM DRIVE>\Users\<USER ACCOUNT NAME>\.<PRODUCT><VERSION>\config\filetypes
 ````
 
-###### for Mac OS X:
+###### For Mac OS X:
 ````
 ~/Library/Preferences/<PRODUCT><VERSION>/filetypes
 ````
 
-###### for Linux and the Other UNIX Systems:
+###### For Linux and the Other UNIX Systems:
 ````
 ~/.<PRODUCT><VERSION>/config/filetypes
 ````
