@@ -4,7 +4,7 @@ You can create custom file types to enable parsing these files in the editor by 
 To enable IntelliJ IDEA to decide how to treat a `.proto` file, you need to:  
 
 1. Download a [configuration file](https://github.com/SpineEventEngine/core-java/blob/master/.idea/filetypes/Google%20Protobuf.xml).  
-2. Move it to IntelliJ IDEA [config directory](https://www.jetbrains.com/idea/help/directories-used-by-intellij-idea-to-store-settings-caches-plugins-and-logs.html) and restart it.
+2. Move it to IntelliJ IDEA [config directory](https://www.jetbrains.com/idea/help/directories-used-by-intellij-idea-to-store-settings-caches-plugins-and-logs.html) and restart the IDE.
 
 ###### For Windows:
 ````
