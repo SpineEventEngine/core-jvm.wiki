@@ -48,3 +48,24 @@ public class Parent {
     }
 }
 ````
+
+## Dealing with `null`s
+
+### `@ParametersAreNonnullByDefault`
+This annotation must be set in `package-info.java` of all the framework packages.
+
+### Use `@Nullable` for parameters and return values that can be `null`
+Everything which is not annotated with `@Nullable` is not `null` by default.
+
+### Checking multiple parameters with `checkNotNull()`
+Non-nullity of parameters should be checked in `public` and `protected` methods to catch incorrect use of the API as early as possible.
+
+If a method accepts two or more parameters that cannot be `null` we call `Preconditions.checkNotNull()` in the order of parameters. `checkNotNull()` must be statically imported:
+
+`````
+    protected void dispatch(Message message, CommandContext context) {
+        checkNotNull(message);
+        checkNotNull(context);
+        ...
+    }
+````` 
