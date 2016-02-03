@@ -54,7 +54,7 @@ public class Parent {
 ### `@ParametersAreNonnullByDefault`
 This annotation must be set in `package-info.java` of all the framework packages.
 
-### Use `@Nullable` for parameters and return values that can be `null`
+### Use `@Nullable` when required
 Everything which is not annotated with `@Nullable` is not `null` by default.
 
 ### Checking multiple parameters with `checkNotNull()`
@@ -69,3 +69,16 @@ If a method accepts two or more parameters that cannot be `null` we call `Precon
         ...
     }
 ````` 
+
+### Check `null` state with `checkNotNull()`
+By convention checking nullity of a state should be done via `checkNotNull()`, not via `checkState()`. For example, a `Product.Builder`’s method `build()` should look like this: 
+
+``````
+    ...
+
+    public Product build() {
+        checkNotNull(this.name, "Product name must be set.");
+        checkNotNull(this.price, "Product price must be set.");
+        ...
+    }
+``````
