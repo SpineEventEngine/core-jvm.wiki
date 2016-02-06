@@ -1,37 +1,17 @@
-
-## JavaDocs
-
-### Class description
-Please use the following layout.
-```
-/**
- * Class description goes here.
- *
- * <p>More details on the class.
- *
- * @author John Doe
- */
-```
-
-## Code in Prototobuf documentation and GitHub comments
-Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
-
-````
-  // This field contains string representation of `AggregateId`.
-  string aggregate_id = 5;
-````
+## General Rules
+We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions but with 4 spaces instead of 2 for indentation, and extensions described in the sections below.
 
 ## Package local member declaration
 In order to express package-visible members in an obvious way please use `/* package */` comment prior to the member declaration. 
 
-````
+````java
   // This field must be accessible from the enclosing package.
   /* package */ MessageService messageService;
 ````
 
 This rule also applies to the fields and methods of the private final inner classes to emphasize the intention to make them visible from the outer class.
 
-````
+````java
 public class Parent {
 
     // ...
@@ -49,6 +29,29 @@ public class Parent {
 }
 ````
 
+## JavaDocs
+
+### Class description
+Please use the following layout.
+```java
+/**
+ * Class description goes here.
+ *
+ * <p>More details on the class.
+ *
+ * @author John Doe
+ */
+```
+
+## Code in Prototobuf documentation and GitHub comments
+Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
+
+````java
+  // This field contains string representation of `AggregateId`.
+  string aggregate_id = 5;
+````
+
+
 ## Dealing with `null`s
 
 ### `@ParametersAreNonnullByDefault`
@@ -62,7 +65,7 @@ Non-nullity of parameters should be checked in `public` and `protected` methods 
 
 If a method accepts two or more parameters that cannot be `null` we call `Preconditions.checkNotNull()` in the order of parameters. `checkNotNull()` must be statically imported:
 
-`````
+`````java
     protected void dispatch(Message message, CommandContext context) {
         checkNotNull(message);
         checkNotNull(context);
@@ -73,7 +76,7 @@ If a method accepts two or more parameters that cannot be `null` we call `Precon
 ### Check `null` state with `checkNotNull()`
 By convention checking nullity of a state should be done via `checkNotNull()`, not via `checkState()`. For example, a `Product.Builder`’s method `build()` should look like this: 
 
-``````
+``````java
     ...
 
     public Product build() {
