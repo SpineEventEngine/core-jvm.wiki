@@ -27,5 +27,15 @@ The following table provides suggested syntax for option declaration in a protob
 `@Size(min=, max=)` | TODO |
 `@Valid` | TODO |
 
+### Constraints provided by Hibernate Validator
+
+| Hibernate Validator Annotation | Spine Counterpart Example | Notes |
+--- | --- | ---
+`@CreditCardNumber(ignoreNonDigitCharacters=)` |  `(pattern).type = "@CreditCardNumber"` | TODO: what do we do about ignoring non-digit characters?
+`@EAN` | `(pattern).type = "@EAN"` | TODO: have type for EAN value.
+`@Email` | `(pattern).type = "@Email"` | The string contains well-formed email address. Spine provides value type `EmailAddress` too.
+`@NotBlank` | TODO |
+`@NotEmpty` | TODO | 
+`@URL(protocol=,host=,port=,regexp=,flags=)` | TODO |
 
 
