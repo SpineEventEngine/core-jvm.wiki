@@ -12,7 +12,7 @@ The following table provides suggested syntax for option declaration in a protob
 
 | Bean Validation Annotation | Spine Counterpart Example | Notes |
 --- | --- | ---
-`@NotNull` | `required = true` | There’s no `null`s in protobuf. The message field must have a non-default value.
+`@NotNull` | `required = true` | There’s no `null`s in protobuf. The message field must be explicitly set. In Java it’s verified via `hasXxx()` methods.
 `@Null` | `absent = true` | The field must be in its default state.
 `@AssertTrue` | `assert = true` | The `bool` field must be `true`.
 `@AssertFalse` | `assert = false` | The `bool` field must be `false`.
