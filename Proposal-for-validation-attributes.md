@@ -16,13 +16,13 @@ The following table provides suggested syntax for option declaration in a protob
 `@DecimalMax(value=,inclusive=)` | `(decimal).max="100.5"; (decimal).inclusive=true` | If `inclusive` true, the comparison is made with equality too.
 `@DecimalMin(value=,inclusive=)` | `(decimal.min)="10.1"; (decimal).inclusive=true` |  If `inclusive` true, the comparison is made with equality too.
 `@Digits(integer=,fraction=)` | `(digits).integer=3; (digits).fraction=2` |
-`@Future` | `(when).in=FUTURE` | The `Timestamp` attribute points to the future.
-`@Past` | `(when).in=PAST` | The `Timestamp` attribute points to the past.
-`@Max(value=)` | `max=10500.1` | Checks whether a floating point or a long/int value is less or equal to the specified value.
+`@Future` | `(when).in=FUTURE` | The `Timestamp` (or another date/time) attribute points to the future.
+`@Past` | `(when).in=PAST` | The `Timestamp` (or another date/time) attribute points to the past.
+`@Max(value=)` | `max=100500.1` | Checks whether a floating point or a long/int value is less or equal to the specified value.
 `@Min(value=)` | `min=100.5` | Checks whether a floating point or a long/int value is higher or equal to the specified value.
 `@Pattern(regex=,flag=)`| TODO | 
 `@Size(min=, max=)` | TODO |
-`@Valid` | TODO |
+`@Valid` | `(valid).value=true` | The request to validate enclosed message object.
 
 ### Constraints provided by Hibernate Validator
 
