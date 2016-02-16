@@ -13,9 +13,6 @@ The following table provides suggested syntax for option declaration in a protob
 | Bean Validation Annotation | Spine Counterpart Example | Notes |
 --- | --- | ---
 `@NotNull` | `required = true` | There’s no `null`s in protobuf. The message field must be explicitly set. In Java it’s verified via `hasXxx()` methods.
-`@Null` | `absent = true` | The field must be in its default state.
-`@AssertTrue` | `assert = true` | The `bool` field must be `true`.
-`@AssertFalse` | `assert = false` | The `bool` field must be `false`.
 `@DecimalMax(value=,inclusive=)` | `(decimal).max="100.5"; (decimal).inclusive=true` | If `inclusive` true, the comparison is made with equality too.
 `@DecimalMin(value=,inclusive=)` | `(decimal.min)="10.1"; (decimal).inclusive=true` |  If `inclusive` true, the comparison is made with equality too.
 `@Digits(integer=,fraction=)` | `(digits).integer=3; (digits).fraction=2` |
