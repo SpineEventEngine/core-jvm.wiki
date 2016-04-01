@@ -12,15 +12,15 @@ The following table provides suggested syntax for option declaration in a protob
 
 | Bean Validation Annotation | Spine Counterpart Example | Notes |
 --- | --- | ---
-`@NotNull` | `required = true` | There’s no `null`s in protobuf. The message field must be explicitly set. In Java it’s verified via `hasXxx()` methods.
-`@DecimalMax(value=,inclusive=)` | `(decimal).max="100.5"; (decimal).inclusive=true` | If `inclusive` true, the comparison is made with equality too.
-`@DecimalMin(value=,inclusive=)` | `(decimal.min)="10.1"; (decimal).inclusive=true` |  If `inclusive` true, the comparison is made with equality too.
-`@Digits(integer=,fraction=)` | `(digits).integer=3; (digits).fraction=2` |
-`@Future` | `(when).in=FUTURE` | The `Timestamp` (or another date/time) attribute points to the future.
-`@Past` | `(when).in=PAST` | The `Timestamp` (or another date/time) attribute points to the past.
-`@Max(value=)` | `max=100500.1` | Checks whether a floating point or a long/int value is less or equal to the specified value.
-`@Min(value=)` | `min=100.5` | Checks whether a floating point or a long/int value is higher or equal to the specified value.
-`@Pattern(regex=,flag=)`| TODO | 
+`@NotNull` | `(required).value = true` | If the field type is `message`, it must be set to a non-default instance; if it is `string` or `bytes`, the value must not be an empty string or array. If the field is repeated, it must have at least one value set, and all its values must be valid.
+`@DecimalMax(value=,inclusive=)` | `(decimal_max).value = "10.5", (decimal_max).inclusive = true` | The field value must be less than (or equal to, if the `inclusive` option is true) the given maximum number. If `inclusive` is `true`, the value can be equal to max.
+`@DecimalMin(value=,inclusive=)` | `(decimal_min).value = "10.5", (decimal_min).inclusive = true` |  The field value must be greater than (or equal to, if the `inclusive` parameter is true) the given minimum number. If `inclusive` is `true`, the value can be equal to min.
+`@Max(value=)` | `(max).value = "10.5"` | Checks whether a floating point or a long/int value is less or equal to the specified value.
+`@Min(value=)` | `(min).value = "10.5"` | Checks whether a floating point or a long/int value is higher or equal to the specified value.
+`@Digits(integer=,fraction=)` | `(digits).integer_max = 2, (digits).fraction_max = 2` |  The field value must be a number with the certain integral/fractional digit count.
+`@Future` | `(when).in=FUTURE` | The field value is a `Timestamp` which points to the moment in the future.
+`@Past` | `(when).in=PAST` | The field value is a `Timestamp` which points to the moment in the past.
+`@Pattern(regex=,flag=)`| `(pattern).regex = "^[A-Za-z0-9+]+$"` |  A string field value must match the given regular expression.
 `@Size(min=, max=)` | TODO |
 `@Valid` | `(valid).value=true` | The request to validate enclosed message object.
 
@@ -34,5 +34,3 @@ The following table provides suggested syntax for option declaration in a protob
 `@NotBlank` | TODO |
 `@NotEmpty` | TODO | 
 `@URL(protocol=,host=,port=,regexp=,flags=)` | TODO |
-
-
