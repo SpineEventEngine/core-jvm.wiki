@@ -88,3 +88,39 @@ By convention checking nullity of a state should be done via `checkNotNull()`, n
         ...
     }
 ``````
+
+### API for tests
+If you *really* need to call some non-public method in tests, add a method wrapper with the access modifier you need.  
+This method must:
+
+* have `@VisibleForTesting` annotation (this means that the method is only for tests);  
+* have the same name as the needed method + `forTest` suffix;  
+* not perform any complex actions, just calling the needed method is the best;  
+* have a JavaDoc stating that this method is provided only for testing, and what method does it wrap.  
+
+The example:
+
+``````java
+    // This is a private method to wrap
+    private void apply(Iterable<? extends Message> messages, CommandContext commandContext) {
+        ...
+    }
+
+    /**
+     * This method is provided <em>only</em> for the purpose of testing event appliers
+     * of an aggregate and must not be called from the production code.
+     *
+     * <p>Calls {@link #apply(Iterable, CommandContext)}.
+     */
+    @VisibleForTesting
+    public final void applyForTest(Message message, CommandContext commandContext) {
+        // may perform some setup
+        init();
+        // may wrap the checked exception
+        try {
+            apply(singletonList(message), commandContext);
+        } catch (InvocationTargetException e) {
+            throw propagate(e);
+        }
+    }
+``````
