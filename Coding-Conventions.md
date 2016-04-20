@@ -125,3 +125,6 @@ The example:
         }
     }
 ``````
+
+### `Unchecked` warnings suppression
+Please suppress `unchecked` warnings via annotation because Gradle doesn't see suppressions via comment, it is only for Intellij IDEA, so there are warnings in build logs.
