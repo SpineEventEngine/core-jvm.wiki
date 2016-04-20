@@ -33,6 +33,7 @@ public class Parent {
 ````
 
 ## JavaDocs
+Please document all non-private elements.
 
 ### Class description
 Please use the following layout.
