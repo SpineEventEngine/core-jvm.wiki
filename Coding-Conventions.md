@@ -26,14 +26,14 @@ public class Parent {
     }
 
     private static final class Inner {
-        //This field is used in the parent scope
+        // This field is used in the parent scope
         /* package */ MessageService messageService;
     }
 }
 ````
 
-## JavaDocs
-Please document all non-private elements.
+## Javadocs
+Please document **all** non-private elements.
 
 ### Class description
 Please use the following layout.
@@ -127,4 +127,4 @@ The example:
 ``````
 
 ### `Unchecked` warnings suppression
-Please suppress `unchecked` warnings via annotation because Gradle doesn't see suppressions via comment, it is only for Intellij IDEA, so there are warnings in build logs.
+Please suppress `unchecked` warnings via annotation because Gradle doesn't see suppressions via comment, it is only for IntelliJ IDEA, so there are warnings in build logs.
