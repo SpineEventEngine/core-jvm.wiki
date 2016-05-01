@@ -97,7 +97,7 @@ This method must:
 * have `@VisibleForTesting` annotation (this means that the method is only for tests);  
 * have the same name as the needed method + `forTest` suffix;  
 * not perform any complex actions, just calling the needed method is the best;  
-* have a JavaDoc stating that this method is provided only for testing, and what method does it wrap.  
+* have a Javadoc stating that this method is provided only for testing, and what method does it wrap.  
 
 The example:
 
