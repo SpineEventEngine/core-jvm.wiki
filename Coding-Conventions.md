@@ -128,3 +128,15 @@ The example:
 
 ### `Unchecked` warnings suppression
 Please suppress `unchecked` warnings via annotation because Gradle doesn't see suppressions via comment, it is only for IntelliJ IDEA, so there are warnings in build logs.
+
+### Comment separators for sections of the class
+Please use such comment separators if you need to split a class into sections:
+
+``````java
+/*
+ * Test command handlers.
+ ************************/
+``````
+
+Such comments are not collapsed in the IDE, so you can collapse all methods in the class and still see the comment separators, which is quite convenient.  
+Typically, the comment separators are useful in big test classes. Please notice that it is better to perform some refactoring instead of splitting a big production class into sections (for example, move members to other classes).
