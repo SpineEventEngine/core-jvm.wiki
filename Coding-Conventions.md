@@ -1,8 +1,9 @@
 ## General Rules
-We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with the following modifications:
+We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with the following general modifications:
 * 4 spaces instead of 2 for indentation;
 * 120 characters right margin (instead of 80 or 100);
-* other extensions and changes described in the sections below.
+
+Other extensions and changes are described in the sections below. 
 
 ## Package local member declaration
 In order to express package-visible members in an obvious way please use `/* package */` comment prior to the member declaration. 
