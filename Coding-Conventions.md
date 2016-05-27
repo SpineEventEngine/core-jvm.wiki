@@ -126,8 +126,11 @@ The example:
     }
 ``````
 
-### `Unchecked` warnings suppression
-Please suppress `unchecked` warnings via annotation because Gradle doesn't see suppressions via comment, it is only for IntelliJ IDEA, so there are warnings in build logs.
+### Suppress `unchecked` warnings using annotation
+Please suppress `unchecked` warnings via annotation (not via comments, as it's also allowed by IntelliJ IDEA). 
+Gradle doesn't see suppressions made via comments, which generates warnings in the build logs.
+
+Please do not forget to provide a comment, why a suppression is valid.
 
 ### Comment separators for sections of the class
 Please use such comment separators if you need to split a class into sections:
