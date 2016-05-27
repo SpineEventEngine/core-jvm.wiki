@@ -137,7 +137,7 @@ Please use such comment separators if you need to split a class into sections:
 
 ``````java
 /*
- * Test command handlers.
+ * Test command handlers
  ************************/
 ``````
 
