@@ -65,6 +65,9 @@ This annotation must be set in `package-info.java` of all the framework packages
 ### Use `@Nullable` when required
 Everything which is not annotated with `@Nullable` is not `null` by default.
 
+### Use `Tests.<T>nullRef()` method in tests
+If it is needed to pass `null` to some method in tests, use `Tests.<T>nullRef()` method to avoid warning suppressions.
+
 ### Checking multiple parameters with `checkNotNull()`
 Non-nullity of parameters should be checked in `public` and `protected` methods to catch incorrect use of the API as early as possible.
 
@@ -91,7 +94,7 @@ By convention checking nullity of a state should be done via `checkNotNull()`, n
     }
 ``````
 
-### API for tests
+## API for tests
 If you *really* need to call some non-public method in tests, add a method wrapper with the access modifier you need.  
 This method must:
 
@@ -127,13 +130,13 @@ The example:
     }
 ``````
 
-### Suppress `unchecked` warnings using annotation
+## Suppress `unchecked` warnings using annotation
 Please suppress `unchecked` warnings via annotation (not via comments, as it's also allowed by IntelliJ IDEA). 
 Gradle doesn't see suppressions made via comments, which generates warnings in the build logs.
 
 Please do not forget to provide a comment, why a suppression is valid.
 
-### Comment separators for sections of the class
+## Comment separators for sections of the class
 Please use such comment separators if you need to split a class into sections:
 
 ``````java
@@ -142,5 +145,5 @@ Please use such comment separators if you need to split a class into sections:
  ************************/
 ``````
 
-Such comments are not collapsed in the IDE, so you can collapse all methods in the class and still see the comment separators, which is quite convenient.  
+Such comments are not collapsed in the IDE, so you can collapse all code blocks in the class and still see the comment separators, which is quite convenient.  
 Typically, the comment separators are useful in big test classes. Please notice that it is better to perform some refactoring instead of splitting a big production class into sections (for example, move members to other classes).
