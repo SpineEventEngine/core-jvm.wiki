@@ -1,9 +1,11 @@
-## General Rules
+# General Rules
 We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with the following general modifications:
 * 4 spaces instead of 2 for indentation;
 * 120 characters right margin (instead of 80 or 100);
 
 Other extensions and changes are described in the sections below. 
+
+# Java Conventions
 
 ## Package local member declaration
 In order to express package-visible members in an obvious way please use `/* package */` comment prior to the member declaration. 
@@ -47,14 +49,6 @@ Please use the following layout.
  * @author John Doe
  */
 ```
-
-## Code in Prototobuf documentation and GitHub comments
-Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
-
-````java
-  // This field contains string representation of `AggregateId`.
-  string aggregate_id = 5;
-````
 
 
 ## Dealing with `null`s
@@ -147,3 +141,36 @@ Please use such comment separators if you need to split a class into sections:
 
 Such comments are not collapsed in the IDE, so you can collapse all code blocks in the class and still see the comment separators, which is quite convenient.  
 Typically, the comment separators are useful in big test classes. Please notice that it is better to perform some refactoring instead of splitting a big production class into sections (for example, move members to other classes).
+
+# Protobuf Conventions
+
+## Protobuf nested types declaration
+
+To improve readability, please declare a nested type right after the field declaration:
+
+````java
+message SearchResponse {
+
+  //Field declaration goes first. 
+  repeated Result results = 1;
+
+  //Nested type is declared after the field of its type.
+  message Result {
+    string url = 1;
+    string title = 2;
+    repeated string snippets = 3;
+  }
+
+}
+````
+
+In case there are several nested-typed fields , the nested type itself is declared after the first field occurrence.
+
+
+## Code in Prototobuf documentation and GitHub comments
+Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
+
+````java
+  // This field contains string representation of `AggregateId`.
+  string aggregate_id = 5;
+````
