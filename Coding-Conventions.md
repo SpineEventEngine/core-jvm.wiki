@@ -39,6 +39,15 @@ public class Parent {
 ## Javadocs
 Please document **all** non-private elements.
 
+## Implementation notes
+Notes on implementation details should be made using the following syntax:
+```java
+/**
+ * Some text with links to {@link AnotherClass} or {@link #methodInThisClass()}.
+ **/
+```
+IDEA treats such a comment as Javadoc and handles links accordingly. Notice that the closing of the comment has two `*` symbols.
+
 ### Class description
 Please use the following layout.
 ```java
