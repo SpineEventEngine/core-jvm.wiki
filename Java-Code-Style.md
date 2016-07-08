@@ -1,14 +1,10 @@
-# General Rules
-* 4 spaces instead of 2 for indentation;
+We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions but with...
+* 4 spaces (instead of 2) for indentation;
 * 120 characters right margin (instead of 80 or 100);
 
 Other extensions and changes are described in the sections below. 
 
-# Java Conventions
-We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with modifications
-described in the section “General Rules” above and those described in the sections below.
-
-## Package local member declaration
+# Package local member declaration
 In order to express package-visible members in an obvious way please use `/* package */` comment prior to the member declaration. 
 
 ````java
@@ -36,10 +32,10 @@ public class Parent {
 }
 ````
 
-## Javadocs
+# Javadocs
 Please document **all** non-private elements.
 
-## Implementation notes
+# Implementation notes
 Notes on implementation details should be made using the following syntax:
 ```java
 /**
@@ -48,7 +44,7 @@ Notes on implementation details should be made using the following syntax:
 ```
 IDEA treats such a comment as Javadoc and handles links accordingly. Notice that the closing of the comment has two `*` symbols.
 
-### Class description
+## Class description
 Please use the following layout.
 ```java
 /**
@@ -61,18 +57,18 @@ Please use the following layout.
 ```
 
 
-## Dealing with `null`s
+# Dealing with `null`s
 
-### `@ParametersAreNonnullByDefault`
+## `@ParametersAreNonnullByDefault`
 This annotation must be set in `package-info.java` of all the framework packages.
 
-### Use `@Nullable` when required
+## Use `@Nullable` when required
 Everything which is not annotated with `@Nullable` is not `null` by default.
 
-### Use `Tests.<T>nullRef()` method in tests
+## Use `Tests.<T>nullRef()` method in tests
 If it is needed to pass `null` to some method in tests, use `Tests.<T>nullRef()` method to avoid warning suppressions.
 
-### Checking multiple parameters with `checkNotNull()`
+## Checking multiple parameters with `checkNotNull()`
 Non-nullity of parameters should be checked in `public` and `protected` methods to catch incorrect use of the API as early as possible.
 
 If a method accepts two or more parameters that cannot be `null` we call `Preconditions.checkNotNull()` in the order of parameters. `checkNotNull()` must be statically imported:
@@ -85,7 +81,7 @@ If a method accepts two or more parameters that cannot be `null` we call `Precon
     }
 ````` 
 
-### Check `null` state with `checkNotNull()`
+## Check `null` state with `checkNotNull()`
 By convention checking nullity of a state should be done via `checkNotNull()`, not via `checkState()`. For example, a `Product.Builder`’s method `build()` should look like this: 
 
 ``````java
@@ -98,7 +94,7 @@ By convention checking nullity of a state should be done via `checkNotNull()`, n
     }
 ``````
 
-## API for tests
+# API for tests
 If you *really* need to call some non-public method in tests, add a method wrapper with the access modifier you need.  
 This method must:
 
@@ -134,13 +130,13 @@ The example:
     }
 ``````
 
-## Suppress `unchecked` warnings using annotation
+# Suppress `unchecked` warnings using annotation
 Please suppress `unchecked` warnings via annotation (not via comments, as it's also allowed by IntelliJ IDEA). 
 Gradle doesn't see suppressions made via comments, which generates warnings in the build logs.
 
 Please do not forget to provide a comment, why a suppression is valid.
 
-## Comment separators for sections of the class
+# Comment separators for sections of the class
 Please use such comment separators if you need to split a class into sections:
 
 ``````java
@@ -151,36 +147,3 @@ Please use such comment separators if you need to split a class into sections:
 
 Such comments are not collapsed in the IDE, so you can collapse all code blocks in the class and still see the comment separators, which is quite convenient.  
 Typically, the comment separators are useful in big test classes. Please notice that it is better to perform some refactoring instead of splitting a big production class into sections (for example, move members to other classes).
-
-# Protobuf Conventions
-
-## Protobuf nested types declaration
-
-To improve readability, please declare a nested type right after the field declaration:
-
-````java
-message SearchResponse {
-
-  //Field declaration goes first. 
-  repeated Result results = 1;
-
-  //Nested type is declared after the field of its type.
-  message Result {
-    string url = 1;
-    string title = 2;
-    repeated string snippets = 3;
-  }
-
-}
-````
-
-In case there are several nested-typed fields , the nested type itself is declared after the first field occurrence.
-
-
-## Code in Prototobuf documentation and GitHub comments
-Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
-
-````java
-  // This field contains string representation of `AggregateId`.
-  string aggregate_id = 5;
-````
