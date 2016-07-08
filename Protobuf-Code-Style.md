@@ -1,0 +1,56 @@
+# General Rules
+
+# File header
+A proto file header should be follow the layout below:
+
+``````protobuf
+//
+// Copyright header goes here...
+//
+syntax = "proto3";
+
+option (type_url_prefix) = "type.spine3.org";
+option java_package = "org.spine3.[package]";
+option java_outer_classname = "[Outer Class Name]";
+option java_multiple_files = true;
+option java_generate_equals_and_hash = true;
+
+import "google/protobuf/timestamp.proto";
+
+import "spine/annotations.proto";
+
+``````
+Note that the `type_url_prexix` option goes immediately before the `java_package`.
+
+Imports of Google Protobuf types should be grouped together after the section with options. Allow one empty line before this group.
+
+Spine-related imports should follow after an empty line break.
+
+# Nested types declaration
+
+To improve readability, please declare a nested type right after the field declaration:
+
+````java
+message SearchResponse {
+
+  // Field declaration goes first. 
+  repeated Result results = 1;
+
+  // Nested type is declared after the field of its type.
+  message Result {
+    string url = 1;
+    string title = 2;
+    repeated string snippets = 3;
+  }
+}
+````
+
+In case there are several nested-typed fields , the nested type itself is declared after the first field occurrence.
+
+# Code in Prototobuf documentation and GitHub comments
+Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
+
+````java
+  // This field contains string representation of `AggregateId`.
+  string aggregate_id = 5;
+````
