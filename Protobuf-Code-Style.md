@@ -1,4 +1,6 @@
 # General Rules
+* 4 spaces (instead of 2) for indentation;
+* 120 characters right margin (instead of 80 or 100);
 
 # File header
 A proto file header should be follow the layout below:
