@@ -47,7 +47,7 @@ Do:
 
 `a == b`
 
-## Use GStrings
+## Use `GString`s
 Because the code reads better and it is more convenient to type:  
 
 `"my string $var and $other"`  
@@ -55,4 +55,8 @@ Because the code reads better and it is more convenient to type:
 instead of:  
 
  `"my sting " + var + " and " + other`.
+
+**NOTE:**  
+`GString` is not `String`. So, be sure, for example, to not put `GString` to `Map<String, Value>`. This can lead to bugs, because the map would return `null` if try to get something by `String`.
+So, always use an appropriate type.
 
