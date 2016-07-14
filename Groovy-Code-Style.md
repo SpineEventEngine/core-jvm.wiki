@@ -47,8 +47,8 @@ Do:
 
 `a == b`
 
-## Use `GString` instead of `String`
-Because the code reads better, it is more convenient to type and helps to avoid bugs:  
+## Use `GString` instead of `String` on construction
+Because the code reads better and it is more convenient to type:  
 
 `"my string $var and $other"`  
 
@@ -57,7 +57,7 @@ instead of:
  `"my sting " + var + " and " + other`.
 
 **NOTE:**  
-`GString` is not `String`. For example, if put `GString` to `Map<String, Value>`, there will be bugs, because the map will return `null` if try to get something by `String`.
-So, use `GString` type to avoid such bugs (especially for map keys). 
-There are some exclusions, though: constants, etc.
+`GString` is not `String`. For example, putting `GString`s to `Map<String, Value>` leads to bugs, because the map will return `null` if try to get something by `String`.
+So, use the exact type to avoid such bugs (especially for map keys). 
+Since it is convenient to use `String`s in other places, we should pay attention to these types.
 
