@@ -58,5 +58,6 @@ instead of:
 
 **NOTE:**  
 `GString` is not `String`. For example, if put `GString` to `Map<String, Value>`, there will be bugs, because the map will return `null` if try to get something by `String`.
-So, use `GString` type to avoid such bugs (especially for map keys). There can be some rare exclusions, though.
+So, use `GString` type to avoid such bugs (especially for map keys). 
+There are some exclusions, though: constants, etc.
 
