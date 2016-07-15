@@ -12,7 +12,8 @@ Always use `return` keyword to make the code more readable and less error-prone.
 Please use explicit types instead of `def` to make the code more readable and less error-prone.
 
 ## Use parentheses
-Please use parentheses in top-level expressions: `println("Hello")` instead of `println "Hello"`.
+Please use parentheses in top-level expressions: `println("Hello")` instead of `println "Hello"`.  
+This should be applied to regular methods in plugin classes. Parentheses can be omitted in the `build.gradle` files.
 
 ## No `public` keyword
 By default, Groovy considers classes and methods public. Do not use any keyword to be more concise.
