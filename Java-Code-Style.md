@@ -130,6 +130,9 @@ The example:
     }
 ``````
 
+# Do not use deprecated `org.mockito.Matchers`
+Use `org.mockito.ArgumentMatchers` instead.
+
 # Suppress `unchecked` warnings using annotation
 Please suppress `unchecked` warnings via annotation (not via comments, as it's also allowed by IntelliJ IDEA). 
 Gradle doesn't see suppressions made via comments, which generates warnings in the build logs.
