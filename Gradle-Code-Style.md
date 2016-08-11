@@ -8,10 +8,6 @@ The reason: it just looks neat.
 ## Use `return` keyword
 Always use `return` keyword to make the code more readable and less error-prone.
 
-## Use explicit types (not `def`)
-Please use explicit types instead of `def` to make the code more readable and less error-prone.  
-There can be rare exclusions, though: for example, if you need to check if a collection with elements of different types contains an element, then an element can be defined using `def`.
-
 ## Use parentheses
 Please use parentheses in top-level expressions: `println("Hello")` instead of `println "Hello"`.  
 This should be applied to regular methods in plugin classes. Parentheses can be omitted in the `build.gradle` files.
