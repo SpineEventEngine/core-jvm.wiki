@@ -59,3 +59,5 @@ instead of:
 So, use the exact type to avoid such bugs (especially for map keys). 
 Since it is convenient to use `String`s in other places, we should pay attention to these types.
 
+## Project-wide properties
+Define in the `ext` block. Use lowerCamelCase as in Gradle documentation and samples.
