@@ -4,6 +4,7 @@
 * [Javadocs](#javadocs)
 * [Implementation notes](#implementation-notes)
 	* [Class description](#class-description)
+* [Wrapping for ternary operator](#wrapping-for-ternary-operator)
 * [Dealing with nulls](#dealing-with-nulls)
 	* [@ParametersAreNonnullByDefault](#parametersarenonnullbydefault)
 	* [Use @Nullable when required](#use-nullable-when-required)
@@ -75,6 +76,14 @@ Please use the following layout.
  */
 ```
 
+# Wrapping for ternary operator
+When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
+
+```java
+final EntityStorageRecord singleResult = shouldApplyFieldMask 
+                                           ? standStorage.read(singleId, fieldMask) 
+                                           : standStorage.read(singleId);
+```
 
 # Dealing with `null`s
 
