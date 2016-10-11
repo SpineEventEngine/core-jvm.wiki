@@ -11,7 +11,7 @@
 	* [Checking multiple parameters with checkNotNull()](#checking-multiple-parameters-with-checknotnull)
 	* [Check null state with checkNotNull()](#check-null-state-with-checknotnull)
 * [API for tests](#api-for-tests)
-* [Do not use deprecated org.mockito.Matchers](#do-not-use-deprecated-orgmockitomatchers)
+	* [Do not use deprecated org.mockito.Matchers](#do-not-use-deprecated-orgmockitomatchers)
 * [Suppress unchecked warnings using annotation](#suppress-unchecked-warnings-using-annotation)
 * [Comment separators for sections of the class](#comment-separators-for-sections-of-the-class)
 
@@ -149,7 +149,7 @@ The example:
     }
 ``````
 
-# Do not use deprecated `org.mockito.Matchers`
+## Do not use deprecated `org.mockito.Matchers`
 Use `org.mockito.ArgumentMatchers` instead.
 
 # Suppress `unchecked` warnings using annotation
