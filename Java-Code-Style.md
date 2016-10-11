@@ -1,4 +1,24 @@
-We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions but with...
+**Table of contents**
+
+* [Package local member declaration](#package-local-member-declaration)
+* [Javadocs](#javadocs)
+* [Implementation notes](#implementation-notes)
+	* [Class description](#class-description)
+* [Dealing with nulls](#dealing-with-nulls)
+	* [@ParametersAreNonnullByDefault](#parametersarenonnullbydefault)
+	* [Use @Nullable when required](#use-nullable-when-required)
+	* [Use Tests.<T>nullRef() method in tests](#use-teststnullref-method-in-tests)
+	* [Checking multiple parameters with checkNotNull()](#checking-multiple-parameters-with-checknotnull)
+	* [Check null state with checkNotNull()](#check-null-state-with-checknotnull)
+* [API for tests](#api-for-tests)
+* [Do not use deprecated org.mockito.Matchers](#do-not-use-deprecated-orgmockitomatchers)
+* [Suppress unchecked warnings using annotation](#suppress-unchecked-warnings-using-annotation)
+* [Comment separators for sections of the class](#comment-separators-for-sections-of-the-class)
+
+
+***
+
+We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with...
 * 4 spaces (instead of 2) for indentation;
 * 120 characters right margin (instead of 80 or 100);
 * other extensions and changes described in the sections below. 
