@@ -1,3 +1,17 @@
+**Table of contents**
+
+ * [No semicolons](#no-semicolons)
+ * [Use return keyword](#use-return-keyword)
+ * [Use parentheses](#use-parentheses)
+ * [No public keyword](#no-public-keyword)
+ * [No Java-style getters and setters definition](#no-java-style-getters-and-setters-definition)
+ * [Use == instead of equals()](#use--instead-of-equals)
+ * [Use GString instead of String on construction](#use-gstring-instead-of-string-on-construction)
+ * [Project-wide properties](#project-wide-properties)
+
+
+***
+
 Please apply our [Java Code Style](https://github.com/SpineEventEngine/core-java/wiki/Java-Code-Style) (what can be applied to Groovy).  
 There are some extensions, differences and Groovy-specific things described below.
 
