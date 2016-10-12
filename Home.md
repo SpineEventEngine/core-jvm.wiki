@@ -11,4 +11,4 @@ Please install a user browser script plugin:
 * for **Firefox** — [Greasemonkey](http://greasemonkey.mozdev.org/)
 * for **Chrome** — [Tempermonkey](http://tampermonkey.net/).
 
-Then install [GitHub TOC User Script](http://spine3.org/gmscripts/gfm-add-toc.user.js). 
+Then install [GitHub TOC User Script](http://spine3.org/gmscripts/add-toc.user.js). 
