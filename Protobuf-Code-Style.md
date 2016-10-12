@@ -1,3 +1,12 @@
+**Table of contents**
+
+* [General Rules](#general-rules)
+* [File header](#file-header)
+* [Nested types declaration](#nested-types-declaration)
+* [Code in Prototobuf documentation and GitHub comments](#code-in-prototobuf-documentation-and-github-comments)
+
+***
+
 # General Rules
 * 4 spaces (instead of 2) for indentation;
 * 120 characters right margin (instead of 80 or 100);
