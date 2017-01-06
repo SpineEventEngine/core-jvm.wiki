@@ -1,6 +1,5 @@
 **Table of contents**
 
-* [Package local member declaration](#package-local-member-declaration)
 * [Javadocs](#javadocs)
 * [Implementation notes](#implementation-notes)
 	* [Class description](#class-description)
@@ -24,33 +23,6 @@ We use [Google Style](https://google.github.io/styleguide/javaguide.html) conven
 * 120 characters right margin (instead of 80 or 100);
 * other extensions and changes described in the sections below. 
 
-# Package local member declaration
-In order to express package-visible members in an obvious way please use `/* package */` comment prior to the member declaration. 
-
-````java
-  // This field must be accessible from the enclosing package.
-  /* package */ MessageService messageService;
-````
-
-This rule also applies to the fields and methods of the private final inner classes to emphasize the intention to make them visible from the outer class.
-
-````java
-public class Parent {
-
-    // ...
-
-    public void startProcessing(Message message) {
-        // ...
-        final Inner innerInstance = getInnerInstance();
-        innerInstance.messageService.processMessage(message);
-    }
-
-    private static final class Inner {
-        // This field is used in the parent scope
-        /* package */ MessageService messageService;
-    }
-}
-````
 
 # Javadocs
 Please document **all** non-private elements.
