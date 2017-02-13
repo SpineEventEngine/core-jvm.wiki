@@ -21,7 +21,6 @@
 
 We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with...
 * 4 spaces (instead of 2) for indentation;
-* 120 characters right margin (instead of 80 or 100);
 * other extensions and changes described in the sections below. 
 
 # Comments for implementation notes
