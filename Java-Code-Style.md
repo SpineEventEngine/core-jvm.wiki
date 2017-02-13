@@ -48,7 +48,7 @@ Please use the following layout.
  */
 ```
 
-## FQNs in Javadoc 
+## FQNs in Javadocs 
 Please write FQNs for classes that stated only in Javadoc. This allows to not obfuscate the real dependencies of the importing class.
 ```java
 /**
