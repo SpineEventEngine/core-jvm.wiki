@@ -53,6 +53,6 @@ The description is later used to compose the release notes. That's why it is imp
 
 **Work in progress**
 
-In some cases the PR is used to present an incomplete piece of code and discuss it with the team members. Github code review tool is then used as a flexible communication tool, allowing to keep the comments right next to the codebase. 
+In some cases the PR is used to present an incomplete piece of code and discuss it with the team members. GitHub code review tool is then used as a flexible communication tool, allowing to keep the comments right next to the codebase. 
 
 The `WIP` label should be applied to the pull requests like this.
