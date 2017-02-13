@@ -1,3 +1,11 @@
+**Table of contents**
+
+* [Branching](#branching)
+* [Versioning](#versioning)
+* [Publishing](#publishing)
+* [Pull Requests](#pull-requests)
+
+
 ### Branching
 
 * `master` is always a production-ready branch;
