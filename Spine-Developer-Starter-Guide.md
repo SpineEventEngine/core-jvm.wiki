@@ -11,3 +11,8 @@ Use Gradle wrapper instead of local Gradle distrubution. To do so you should use
 
 ### Note
 - you must give Gradle wrapper execution rights first on Unix-based systems (`chmod +x ./gradlew`).
+
+
+### Development
+
+Please check the [Development Process page](https://github.com/SpineEventEngine/core-java/wiki/Development-Process) for the details.
