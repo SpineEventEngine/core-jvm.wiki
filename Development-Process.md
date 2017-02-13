@@ -9,7 +9,7 @@
 ### Branching
 
 * `master` is always a production-ready branch;
-* every change to the codebase is made through a separate feature branch;
+* every change to the codebase is made through a separate feature branch.
 
 Generally each feature branch should be based on `master` to make the merge commits clear. Creation of the feature branch on top of another feature branch should be avoided.
 
@@ -37,7 +37,7 @@ The artifacts built basing on the feature branches **must not** be published.
 * one of the team members is set to be a **reviewer**; the author of the pull request is set to **assignee**;
 * there can be several reviewers for a particular pull request; however, the assignee (author) remains responsible for the changes made;
 * during the review process there may be several iterations of the author's changes and reviewer's comments;
-* `@<username> PTAL.` **must** be used to notify another person about the changes or comments made; it makes it easier to trace the GitHub conversations requiring some attention.
+* `@<username> PTAL.` **must** be used to notify another person about the changes or comments made; it makes it easier to trace the GitHub conversations requiring some attention;
 * as soon as the changes are reviewed and pass the automated checks, the assignee is responsible for merging the changes and deleting the feature branch. No stale or outdated branches should remain. 
 
 **Description**
@@ -46,7 +46,7 @@ Each pull request **must** have a descent description.
 
 * the context of the change (circumstances triggered the change);
 * the issue to fix or the feature to implement: what it is;
-* the expected behaviour after the change; optionally, some code snippets.
+* the expected behaviour after the change; optionally, some code snippets;
 * (optional) dependency updates, increased versions of the framework etc.
 
 The description is later used to compose the release notes. That's why it is important to keep it detailed for traceability.
