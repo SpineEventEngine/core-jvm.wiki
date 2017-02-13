@@ -1,8 +1,9 @@
 **Table of contents**
 
+* [Comments for implementation notes](#comments-for-implementation-notes)
 * [Javadocs](#javadocs)
-* [Implementation notes](#implementation-notes)
 	* [Class description](#class-description)
+	* [Do not use imports for referencing classes from Javadocs](#do-not-use-imports-for-referencing-classes-from-javadocs)
 * [Wrapping for ternary operator](#wrapping-for-ternary-operator)
 * [Dealing with nulls](#dealing-with-nulls)
 	* [@ParametersAreNonnullByDefault](#parametersarenonnullbydefault)
@@ -23,11 +24,7 @@ We use [Google Style](https://google.github.io/styleguide/javaguide.html) conven
 * 120 characters right margin (instead of 80 or 100);
 * other extensions and changes described in the sections below. 
 
-
-# Javadocs
-Please document **all** non-private elements.
-
-# Implementation notes
+# Comments for implementation notes
 Notes on implementation details should be made using the following syntax:
 ```java
 /**
@@ -35,6 +32,9 @@ Notes on implementation details should be made using the following syntax:
  **/
 ```
 IDEA treats such a comment as Javadoc and handles links accordingly. Notice that the closing of the comment has two `*` symbols.
+
+# Javadocs
+Please document **all** non-private elements.
 
 ## Class description
 Please use the following layout.
@@ -48,15 +48,34 @@ Please use the following layout.
  */
 ```
 
-## FQNs in Javadocs 
-Please write FQNs for classes that stated only in Javadocs. This allows to not obfuscate the real dependencies of the importing class.
+## Do not use imports for referencing classes from Javadocs
+Avoid using importing a class just to reference the class from a Javadoc. Such false imports obfuscate the real dependencies of the importing class.
+
+In order to reference a class or a member of the class, which is not imported by the class you document, please use the following `{@link}` syntax:
+
 ```java
 /**
- * Some text with links to {@link <FQN>.AnotherClass} or {@link #methodInThisClass()}.
- * @see <FQN>.OneMoreClass
- **/
+ * ...
+ * Use the {@link org.spine3.package.SomeClass#getComponentAt(int) SomeClass.getComponentAt()} method.
+ */
+```
+You may also want to reference an element using `{@linkplain}` syntax:
+
+```java
+/**
+ * ...
+ * This class {@linkplain org.spine3.package.SomeClass#getComponentAt(int) obtains a component} by its index.
+ */
 ```
 
+If you need to include a class or its member into the “See Also” section, please use the following syntax:
+
+```java
+/**
+ * ...
+ * @see org.spine3.package.SomeClass#getComponentAt(int) SomeClass.getComponentAt(int)
+ */
+```
 
 # Wrapping for ternary operator
 When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
