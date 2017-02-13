@@ -31,6 +31,8 @@ The artifacts built basing on the feature branches **must not** be published.
 
 ### Pull Requests
 
+**Workflow**
+
 * once the change is assumed ready-to-merge, a pull request from the feature branch to `master` is created;
 * one of the team members is set to be a **reviewer**; the author of the pull request is set to **assignee**;
 * there can be several reviewers for a particular pull request; however, the assignee (author) remains responsible for the changes made;
@@ -38,7 +40,7 @@ The artifacts built basing on the feature branches **must not** be published.
 * `@<username> PTAL.` **must** be used to notify another person about the changes or comments made; it makes it easier to trace the Github conversations requiring some attention.
 * as soon as the changes are reviewed and pass the automated checks, the assignee is responsible for merging the changes and deleting the feature branch. No stale or outdated branches should remain. 
 
-
+**Description**
 
 Each pull request **must** have a descent description. 
 
@@ -48,3 +50,9 @@ Each pull request **must** have a descent description.
 * (optional) dependency updates, increased versions of the framework etc.
 
 The description is later used to compose the release notes. That's why it is important to keep it detailed for traceability.
+
+**Work in progress**
+
+In some cases the PR is used to present an incomplete piece of code and discuss it with the team members. Github code review tool is then used as a flexible communication tool, allowing to keep the comments right next to the codebase. 
+
+The `WIP` label should be applied to the pull requests like this.
