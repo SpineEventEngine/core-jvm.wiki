@@ -37,7 +37,7 @@ The artifacts built basing on the feature branches **must not** be published.
 * one of the team members is set to be a **reviewer**; the author of the pull request is set to **assignee**;
 * there can be several reviewers for a particular pull request; however, the assignee (author) remains responsible for the changes made;
 * during the review process there may be several iterations of the author's changes and reviewer's comments;
-* `@<username> PTAL.` **must** be used to notify another person about the changes or comments made; it makes it easier to trace the Github conversations requiring some attention.
+* `@<username> PTAL.` **must** be used to notify another person about the changes or comments made; it makes it easier to trace the GitHub conversations requiring some attention.
 * as soon as the changes are reviewed and pass the automated checks, the assignee is responsible for merging the changes and deleting the feature branch. No stale or outdated branches should remain. 
 
 **Description**
