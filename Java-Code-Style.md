@@ -48,6 +48,16 @@ Please use the following layout.
  */
 ```
 
+## FQNs in Javadoc 
+Please write FQNs for classes that stated only in Javadoc. This allows to not obfuscate the real dependencies of the importing class.
+```java
+/**
+ * Some text with links to {@link <FQN>.AnotherClass} or {@link #methodInThisClass()}.
+ * @see <FQN>.OneMoreClass
+ **/
+```
+
+
 # Wrapping for ternary operator
 When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
 
