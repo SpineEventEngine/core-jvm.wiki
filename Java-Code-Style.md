@@ -93,7 +93,7 @@ import static java.lang.String.format;
 
    final String msg = format("Missing event handler for event class %s", eventClass);
 ```
-This makes the code more compact. And w* e don't really need to read the text `String` twice on a line.
+This makes the code more compact. And we don't really need to read the text `String` twice on a line.
 
 # Dealing with `null`s
 
