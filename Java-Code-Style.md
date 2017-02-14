@@ -5,6 +5,7 @@
 	* [Class description](#class-description)
 	* [Do not use imports for referencing classes from Javadocs](#do-not-use-imports-for-referencing-classes-from-javadocs)
 * [Wrapping for ternary operator](#wrapping-for-ternary-operator)
+* [Static import for String.format()](#static-import-for-stringformat)
 * [Dealing with nulls](#dealing-with-nulls)
 	* [@ParametersAreNonnullByDefault](#parametersarenonnullbydefault)
 	* [Use @Nullable when required](#use-nullable-when-required)
@@ -84,6 +85,15 @@ final EntityStorageRecord singleResult = shouldApplyFieldMask
                                            ? standStorage.read(singleId, fieldMask) 
                                            : standStorage.read(singleId);
 ```
+# Static import for `String.format()`
+Do use the following syntax for building formatted strings:
+```java
+import static java.lang.String.format;
+...
+
+   final String msg = format("Missing event handler for event class %s", eventClass);
+```
+This makes the code more compact. And w* e don't really need to read the text `String` twice on a line.
 
 # Dealing with `null`s
 
