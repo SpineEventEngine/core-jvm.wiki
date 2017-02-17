@@ -1,6 +1,5 @@
 **Table of contents**
 
-* [Comments for implementation notes](#comments-for-implementation-notes)
 * [Javadocs](#javadocs)
 	* [Class description](#class-description)
 	* [Do not use imports for referencing classes from Javadocs](#do-not-use-imports-for-referencing-classes-from-javadocs)
@@ -23,15 +22,6 @@
 We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with...
 * 4 spaces (instead of 2) for indentation;
 * other extensions and changes described in the sections below. 
-
-# Comments for implementation notes
-Notes on implementation details should be made using the following syntax:
-```java
-/**
- * Some text with links to {@link AnotherClass} or {@link #methodInThisClass()}.
- **/
-```
-IDEA treats such a comment as Javadoc and handles links accordingly. Notice that the closing of the comment has two `*` symbols.
 
 # Javadocs
 Please document **all** non-private elements.
