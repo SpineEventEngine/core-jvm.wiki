@@ -46,7 +46,7 @@ In order to reference a class or a member of the class, which is not imported by
 ```java
 /**
  * ...
- * Use the {@link org.spine3.package.SomeClass#getComponentAt(int) SomeClass.getComponentAt()} method.
+ * Use the {@link org.spine3.package.MyClass#myMethod(int) MyClass.myMethod()} method.
  */
 ```
 You may also want to reference an element using `{@linkplain}` syntax:
@@ -54,7 +54,7 @@ You may also want to reference an element using `{@linkplain}` syntax:
 ```java
 /**
  * ...
- * This class {@linkplain org.spine3.package.SomeClass#getComponentAt(int) obtains a component} by its index.
+ * This class {@linkplain org.spine3.package.MyClass#myMethod(int) obtains} a component by its index.
  */
 ```
 
@@ -63,7 +63,7 @@ If you need to include a class or its member into the “See Also” section, pl
 ```java
 /**
  * ...
- * @see org.spine3.package.SomeClass#getComponentAt(int) SomeClass.getComponentAt(int)
+ * @see org.spine3.package.MyClass#myMethod(int) MyClass.myMethod(int)
  */
 ```
 
