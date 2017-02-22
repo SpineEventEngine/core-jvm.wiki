@@ -4,7 +4,7 @@ Warnings produced during documentation generation may cause mistakes in javadocs
 ###General advice###
 General advice based on mistakes of our contributors:
 
-* Do not use `@inheritDoc` in constructor documentation.
+* Do not use `{@inheritDoc}` in constructor documentation.
 
 It's invalid Javadoc construction, that produce empty constructor documentation.
 
@@ -19,7 +19,7 @@ class Base {
 }
 
 class Derived extends Base {
-    /** @inheritDoc */
+    /** {@inheritDoc} */
     Derived() {}
 }
 ```
