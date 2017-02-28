@@ -1,8 +1,8 @@
 ###Foreword###
-Warnings produced during documentation generation may cause mistakes in javadocs. It's the sign to check the documentation correctness.
+Warnings produced during documentation generation may cause mistakes in Javadocs. It's the sign to check the documentation correctness.
 
 ###General advice###
-General advice based on mistakes of our contributors:
+General advice based on our experience:
 
 * Do not use `{@inheritDoc}` in constructor documentation.
 
@@ -37,6 +37,36 @@ class Base {
 class Derived extends Base {
     /** @see Base#Base() */
     Derived() {}
+}
+```
+
+* Javadocs should not introduce a new imports.
+
+It's pollute implicit class dependencies. Keep imports clean using fully qualified names.
+
+For example, if you link `Foo` class in Javadocs, that does not appear explicitly in the code, don't write Javadocs in the following manner:
+
+```java
+package com.example.foo;
+
+import com.example.bar.Bar;
+
+/**
+ * @see Bar
+ */
+class Foo {
+}
+```
+
+Instead use fully qualified name:
+
+```java
+package com.example.foo;
+
+/**
+ * @see com.example.bar.Bar
+ */
+class Foo {
 }
 ```
 
