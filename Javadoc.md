@@ -1,10 +1,10 @@
-###Foreword###
+###Run Javadoc tool periodically###
+
 Warnings produced during documentation generation may cause mistakes in Javadocs. It's the sign to check the documentation correctness.
 
-###General advice###
-General advice based on our experience:
+Analyze Javadoc warnings, if any. That's either can improve your understanding of Javadoc syntax or indicate outdated links or something else. So do not ignore warnings blindly.
 
-* Make proper choice between `@link` and `@linkplain`.
+###Make proper choice between `@link` and `@linkplain`.###
 
 If a link label is a program element name, use `@link`:
 
@@ -24,7 +24,7 @@ Otherwise, if a link label is a plain text, use `@linkplain`:
 
 In this case, `documents` will displayed as a plain text.   
 
-* Do not use `{@inheritDoc}` in constructor documentation.
+###Do not use `{@inheritDoc}` in constructor documentation.###
 
 It's invalid Javadoc construction, that produce empty constructor documentation.
 
@@ -60,7 +60,7 @@ class Derived extends Base {
 }
 ```
 
-* Javadocs should not introduce a new imports.
+###Javadocs should not introduce a new imports.###
 
 It's pollute implicit class dependencies. Keep imports clean using fully qualified names.
 
@@ -90,8 +90,7 @@ class Foo {
 }
 ```
 
-* Do not use `@link` or `@linkplain` tags with primitives. Use `@code` instead.
+###Do not use `@link` or `@linkplain` with keywords.###
 
-###Conclusions###
-* To be sure that the documentation is fine, run Javadoc tool periodically, to ensure that no errors produced by the tool.
-* Do not ignore the warnings blindly.
+Use `@code` instead.
+In particular, it relates to primitives or literals like `null`, `true`, `false`.
