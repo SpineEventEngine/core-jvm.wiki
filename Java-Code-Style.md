@@ -24,48 +24,8 @@ We use [Google Style](https://google.github.io/styleguide/javaguide.html) conven
 * other extensions and changes described in the sections below. 
 
 # Javadocs
-Please document **all** non-private elements.
-
-## Class description
-Please use the following layout.
-```java
-/**
- * Class description goes here.
- *
- * <p>More details on the class.
- *
- * @author John Doe
- */
-```
-
-## Do not use imports for referencing classes from Javadocs
-Avoid using importing a class just to reference the class from a Javadoc. Such false imports obfuscate the real dependencies of the importing class.
-
-In order to reference a class or a member of the class, which is not imported by the class you document, please use the following `{@link}` syntax:
-
-```java
-/**
- * ...
- * Use the {@link org.example.MyClass#myMethod(int) MyClass.myMethod()} method.
- */
-```
-You may also want to reference an element using `{@linkplain}` syntax:
-
-```java
-/**
- * ...
- * This class {@linkplain org.example.MyClass#myMethod(int) obtains} a component by its index.
- */
-```
-
-If you need to include a class or its member into the “See Also” section, please use the following syntax:
-
-```java
-/**
- * ...
- * @see org.example.MyClass#myMethod(int) MyClass.myMethod(int)
- */
-```
+See [this](https://github.com/SpineEventEngine/core-java/wiki/Javadoc)
+wiki page.
 
 # Wrapping for ternary operator
 When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
