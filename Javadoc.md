@@ -1,8 +1,51 @@
+###Document **all** non-private elements.###
+
+###Use the following layout for a class description###
+```java
+/**
+ * Class description goes here.
+ *
+ * <p>More details on the class.
+ *
+ * @author John Doe
+ */
+```
+
 ###Run Javadoc tool periodically###
 
 Warnings produced during documentation generation may cause mistakes in Javadocs. It's the sign to check the documentation correctness.
 
 Analyze Javadoc warnings, if any. That's either can improve your understanding of Javadoc syntax or indicate outdated links or something else. So do not ignore warnings blindly.
+
+###Javadocs should not introduce a new imports.###
+
+It's pollute implicit class dependencies. Keep imports clean using fully qualified names.
+
+For example, if you link `Foo` class in Javadocs, that does not appear explicitly in the code, don't write Javadocs in the following manner:
+
+```java
+package com.example.foo;
+
+import com.example.bar.Bar;
+
+/**
+ * @see Bar
+ */
+class Foo {
+}
+```
+
+Instead use fully qualified name:
+
+```java
+package com.example.foo;
+
+/**
+ * @see com.example.bar.Bar
+ */
+class Foo {
+}
+```
 
 ###Make proper choice between `@link` and `@linkplain`.###
 
@@ -57,36 +100,6 @@ class Base {
 class Derived extends Base {
     /** @see Base#Base() */
     Derived() {}
-}
-```
-
-###Javadocs should not introduce a new imports.###
-
-It's pollute implicit class dependencies. Keep imports clean using fully qualified names.
-
-For example, if you link `Foo` class in Javadocs, that does not appear explicitly in the code, don't write Javadocs in the following manner:
-
-```java
-package com.example.foo;
-
-import com.example.bar.Bar;
-
-/**
- * @see Bar
- */
-class Foo {
-}
-```
-
-Instead use fully qualified name:
-
-```java
-package com.example.foo;
-
-/**
- * @see com.example.bar.Bar
- */
-class Foo {
 }
 ```
 
