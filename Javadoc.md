@@ -1,4 +1,4 @@
-###Document **all** non-private elements.###
+###Document **all** non-private elements###
 
 ###Use the following layout for a class description###
 ```java
@@ -13,15 +13,15 @@
 
 ###Run Javadoc tool periodically###
 
-Warnings produced during documentation generation may cause mistakes in Javadocs. It's the sign to check the documentation correctness.
+Warnings produced during documentation generation may cause a mistakes in Javadocs. It's the sign to check the documentation correctness.
 
-Analyze Javadoc warnings, if any. That's either can improve your understanding of Javadoc syntax or indicate outdated links or something else. So do not ignore warnings blindly.
+Analyze a Javadoc warnings, if any. It either can improve your understanding of the Javadoc syntax or indicate an outdated links or something else. So do not ignore the warnings blindly.
 
-###Javadocs should not introduce a new imports.###
+###Javadocs should not introduce a new imports###
 
-It's pollute implicit class dependencies. Keep imports clean using fully qualified names.
+It pollutes implicit class dependencies. Keep imports clean using a fully qualified names.
 
-For example, if you link `Foo` class in Javadocs, that does not appear explicitly in the code, don't write Javadocs in the following manner:
+For example, if you link `Foo` class in a Javadocs, that does not appear explicitly in the code, don't write a Javadocs in the following manner:
 
 ```java
 package com.example.foo;
@@ -35,7 +35,7 @@ class Foo {
 }
 ```
 
-Instead use fully qualified name:
+Instead use the fully qualified name:
 
 ```java
 package com.example.foo;
@@ -47,7 +47,7 @@ class Foo {
 }
 ```
 
-###Make proper choice between `@link` and `@linkplain`.###
+###Make proper choice between `@link` and `@linkplain`###
 
 If a link label is a program element name, use `@link`:
 
@@ -67,9 +67,9 @@ Otherwise, if a link label is a plain text, use `@linkplain`:
 
 In this case, `documents` will displayed as a plain text.   
 
-###Do not use `{@inheritDoc}` in constructor documentation.###
+###Do not use `{@inheritDoc}` in a constructor documentation###
 
-It's invalid Javadoc construction, that produce empty constructor documentation.
+It's invalid Javadoc construction, that produce an empty constructor documentation.
 
 In this case `Derived` constructor documentation will be empty:
 
@@ -87,7 +87,7 @@ class Derived extends Base {
 }
 ```
 
-If you want pay attention at `Base` constructor doc, do it in this or similar ways: 
+If you want pay attention at the `Base` constructor doc, do it in this or similar ways: 
 
 ```java
 class Base {
@@ -103,7 +103,20 @@ class Derived extends Base {
 }
 ```
 
-###Do not use `@link` or `@linkplain` with keywords.###
+###Do not use `@link` or `@linkplain` with keywords###
 
 Use `@code` instead.
 In particular, it relates to primitives or literals like `null`, `true`, `false`.
+
+This Javadoc is correct:
+
+```java
+/** Returns {@code true} if some condition... */
+```
+
+But this Javadoc generates the warning, because Javadoc tool can't link a `true` literal:
+
+```java
+/** Returns {@link true} if some condition... */
+```
+
