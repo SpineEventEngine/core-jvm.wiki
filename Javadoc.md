@@ -1,6 +1,6 @@
-###Document **all** non-private elements###
+### Document **all** non-private elements ###
 
-###Use the following layout for a class description###
+### Use the following layout for a class description ###
 ```java
 /**
  * Class description goes here.
@@ -11,13 +11,13 @@
  */
 ```
 
-###Run Javadoc tool periodically###
+### Run Javadoc tool periodically ###
 
 Warnings produced during documentation generation may cause a mistakes in Javadocs. It's the sign to check the documentation correctness.
 
 Analyze a Javadoc warnings, if any. It either can improve your understanding of the Javadoc syntax or indicate an outdated links or something else. So do not ignore the warnings blindly.
 
-###Javadocs should not introduce a new imports###
+### Javadocs should not introduce a new imports ###
 
 It pollutes implicit class dependencies. Keep imports clean using a fully qualified names.
 
@@ -47,7 +47,7 @@ class Foo {
 }
 ```
 
-###Make proper choice between `@link` and `@linkplain`###
+### Make proper choice between `@link` and `@linkplain` ###
 
 If a link label is a program element name, use `@link`:
 
@@ -67,7 +67,7 @@ Otherwise, if a link label is a plain text, use `@linkplain`:
 
 In this case, `documents` will displayed as a plain text.   
 
-###Do not use `{@inheritDoc}` in a constructor documentation###
+### Do not use `{@inheritDoc}` in a constructor documentation ###
 
 It's invalid Javadoc construction, that produce an empty constructor documentation.
 
@@ -103,7 +103,7 @@ class Derived extends Base {
 }
 ```
 
-###Do not use `@link` or `@linkplain` with keywords###
+### Do not use `@link` or `@linkplain` with keywords ###
 
 Use `@code` instead.
 In particular, it relates to primitives or literals like `null`, `true`, `false`.
