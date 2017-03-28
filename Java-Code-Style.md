@@ -1,8 +1,6 @@
 **Table of contents**
 
 * [Javadocs](#javadocs)
-	* [Class description](#class-description)
-	* [Do not use imports for referencing classes from Javadocs](#do-not-use-imports-for-referencing-classes-from-javadocs)
 * [Wrapping for ternary operator](#wrapping-for-ternary-operator)
 * [Static import for String.format()](#static-import-for-stringformat)
 * [Dealing with nulls](#dealing-with-nulls)
