@@ -22,3 +22,11 @@ To enable IntelliJ IDEA to decide how to treat a `.proto` file, you need to:
 ````
 
 Where `PRODUCT` is `IntelliJIdea` or `IdeaIC`, `VERSION` is IntelliJ IDEA version (14, 15, etc).
+
+
+### Live Templates
+
+The templates are available for the repeated patterns. To install the template group please use the provided `spine.xml` file. It should be copied to the IDEA settings folder (more on that [here](https://www.jetbrains.com/help/idea/sharing-live-templates.html)).
+
+After the installation the IDEA should be restarted. The settings screen will then look like this:
+![IDEA `spine` group](https://lh3.googleusercontent.com/uYL0qbZ5JRdAKCMllJzLT62IPLV9e1YBwLKpuV8X8B0a75RTHsxcBI7qkdABegCJMBxzYMAF0fE-BW4=w1596-h659-rw)
