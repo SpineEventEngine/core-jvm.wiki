@@ -1,19 +1,18 @@
 ### Automatic configuration updates
 
-All Spine projects use the same code style settings, inspection profiles etc. The manual updating of these files after a change in a project is time consuming. There is the script `core-java/config/update-spine-config`, which solves the problem and updates required files automatically.
-
-#### What the script actually does:
-1. Takes files from `core-java` and updates them in a project, where it is located.
-2. If there are differences between local versions and downloaded ones, executes the following steps.
-3. Creates a new branch.
-4. Pushes a commit with the updated files.
+All Spine projects use the same code style settings, inspection profiles etc. The manual updating of these files after a change in a project is time consuming. There is the script, `core-java/config/update-spine-config`, which solves the problem and updates required files automatically.
 
 #### The script usage
 E.g. you want to update configuration for `core-java/tools`:
 
-1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/foo`. Where `foo` is a sub folder in `tools` project directory (the script assumes, that it is located in a project sub folder).
-2. Change the list of files, which you want to update, if there specific requirements.
-3. Execute the script.
+1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/config`.
+2. Optional: change the list of files, which you want to update.
+3. Execute the script, which does the following:
+    1. Replaces files by the corresponding ones from `core-java`.
+    2. If there are differences after the replacement, executes the following steps.
+    3. Creates a new branch.
+    4. Creates a commit with the updated files.
+    5. Pushes the commit.
 4. Manually create a pull request for the changes.
 
 ### Configure `.proto` File Type
