@@ -1,20 +1,3 @@
-### Automatic configuration updates
-
-All Spine projects use the same code style settings, inspection profiles etc. The manual updating of these files after a change in a project is time consuming. There is the script, `core-java/config/update-spine-config`, which solves the problem and updates required files automatically.
-
-#### The script usage
-E.g. you want to update configuration for `core-java/tools`:
-
-1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/config`.
-2. Optional: change the list of files, which you want to update.
-3. Execute the script, which does the following:
-    1. Replaces files by the corresponding ones from `core-java`.
-    2. If there are differences after the replacement, executes the following steps.
-    3. Creates a new branch.
-    4. Creates a commit with the updated files.
-    5. Pushes the commit.
-4. Manually create a pull request for the changes.
-
 ### Configure `.proto` File Type
 
 You can create custom file types to enable parsing these files in the editor by defining highlighting schemes for keywords, comments, numbers, etc.  
@@ -47,3 +30,20 @@ The templates are available for the repeated patterns. To install the template g
 
 After the installation the IDEA should be restarted. The settings screen will then look like this:
 ![IDEA `spine` group](https://docs.google.com/uc?id=0B562RqcmJm7OdlFwV19uNFJMMHc)
+
+### Automatic configuration updates
+
+All Spine projects use the same code style settings, inspection profiles etc. The manual updating of these files after a change in a project is time consuming. There is the script, `core-java/config/update-spine-config`, which solves the problem and updates required files automatically.
+
+#### The script usage
+E.g. you want to update configuration for `core-java/tools`:
+
+1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/config`.
+2. Optional: change the list of files, which you want to update.
+3. Execute the script, which does the following:
+    1. Replaces files by the corresponding ones from `core-java`.
+    2. If there are differences after the replacement, executes the following steps.
+    3. Creates a new branch.
+    4. Creates a commit with the updated files.
+    5. Pushes the commit.
+4. Manually create a pull request for the changes.
