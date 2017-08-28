@@ -36,7 +36,7 @@ After the installation the IDEA should be restarted. The settings screen will th
 All Spine projects use the same code style settings, inspection profiles etc. The manual updating of these files after a change in a project is time consuming. There is the script, `core-java/config/update-spine-config`, which solves the problem and updates required files automatically.
 
 #### The script usage
-E.g. you want to update configuration for `core-java/tools`:
+E.g. you want to update configuration for `SpineEventEngine/tools`:
 
 1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/config`.
 2. Optional: change the list of files, which you want to update.
