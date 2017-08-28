@@ -39,7 +39,7 @@ All Spine projects use the same code style settings, inspection profiles etc. Th
 E.g. you want to update configuration for `SpineEventEngine/tools`:
 
 1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/config`.
-2. Optional: change the list of files, which you want to update.
+2. (Optional): change the list of files, which you want to update. By default it updates `.idea/` configuration and the contents of `scripts/` folder.
 3. Execute the script, which does the following:
     1. Replaces files by the corresponding ones from `core-java`.
     2. If there are differences after the replacement, executes the following steps.
