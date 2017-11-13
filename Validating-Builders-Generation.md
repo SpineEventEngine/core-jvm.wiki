@@ -1,3 +1,12 @@
+**Table of contents**
+
+		* [Concepts](#concepts)
+		* [Configuration](#configuration)
+		* [Artifacts](#artifacts)
+		* [Migration](#migration)
+			* [Migrating from spine-model-compiler:0.9.78-SNAPSHOT](#migrating-from-spine-model-compiler0978-snapshot)
+		* [Example](#example)
+
 ### Concepts
 
 `ValidatingBuilder` is a builder that validates messages according to their Protobuf definition during instantiation.
