@@ -12,6 +12,14 @@ Use Gradle wrapper instead of local Gradle distrubution. To do so you should use
 ### Note
 - you must give Gradle wrapper execution rights first on Unix-based systems (`chmod +x ./gradlew`).
 
+### IntelliJ IDEA Configuration
+
+#### Set the settings repository
+Set the URL (File -> Settings Repository) in the [Settings Repository plug-in](https://github.com/JetBrains/intellij-community/tree/master/plugins/settings-repository):
+```
+https://github.com/SpineEventEngine/idea-settings
+```
+The settings will be automatically updated when updating the project which uses the shared settings.
 
 ### Development
 
