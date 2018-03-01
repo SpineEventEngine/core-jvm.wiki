@@ -80,6 +80,9 @@ By convention checking nullity of a state should be done via `checkNotNull()`, n
     }
 ``````
 
+# Returning immutable collections
+If a method returns a collection it must be immutable. Prefer those provided by Guava.
+
 # API for tests
 If you *really* need to call some non-public method in tests, add a method wrapper with the access modifier you need.  
 This method must:
