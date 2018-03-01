@@ -9,6 +9,7 @@
 	* [Use Tests.<T>nullRef() method in tests](#use-teststnullref-method-in-tests)
 	* [Checking multiple parameters with checkNotNull()](#checking-multiple-parameters-with-checknotnull)
 	* [Check null state with checkNotNull()](#check-null-state-with-checknotnull)
+* [Returning immutable collections](#returning-immutable-collections)
 * [API for tests](#api-for-tests)
 	* [Do not use deprecated org.mockito.Matchers](#do-not-use-deprecated-orgmockitomatchers)
 * [Suppress unchecked warnings using annotation](#suppress-unchecked-warnings-using-annotation)
