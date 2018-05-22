@@ -51,8 +51,8 @@ E.g. you want to update configuration for `SpineEventEngine/tools`:
 ## Enable Error Prone
 
 1. Start IDEA and open the Plugins dialog.
-2. Browse Repositories, choose the category `Build`.
-3. Find the error-prone plugin.
+2. Click the button “Browse repositories”, choose the category `Build`.
+3. Find the “Error-prone Compiler Integration” plugin.
 4. Right-click and choose “Download and install”.
 
 The IDE will restart after you close the dialogs.
