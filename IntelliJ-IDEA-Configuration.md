@@ -63,3 +63,11 @@ The IDE will restart after you close the dialogs.
 1. Open Settings (if under macOS, Preferences) dialog. 
 2. Select Compiler | Java Compiler | Use compiler: Javac with error-prone.
 3. Make sure that Compiler | Use external build is NOT selected.
+
+### Exclude `generated` files
+
+Add the following option to the “Additional command line parameters” field of the Compiler | Java Compiler dialog:
+
+```bash
+-XepExcludedPaths:.*/generated/.*
+```
