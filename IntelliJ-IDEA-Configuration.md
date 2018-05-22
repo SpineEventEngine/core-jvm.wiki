@@ -50,9 +50,16 @@ E.g. you want to update configuration for `SpineEventEngine/tools`:
 
 ## Enable Error Prone
 
+### Installing Plug-in
 1. Start IDEA and open the Plugins dialog.
 2. Click the button “Browse repositories”, choose the category `Build`.
 3. Find the “Error-prone Compiler Integration” plugin.
 4. Right-click and choose “Download and install”.
 
 The IDE will restart after you close the dialogs.
+
+### Selecting Compiler
+
+1. Open Settings (if under macOS, Preferences) dialog. 
+2. Select Compiler | Java Compiler | Use compiler: Javac with error-prone.
+3. Make sure that Compiler | Use external build is NOT selected.
