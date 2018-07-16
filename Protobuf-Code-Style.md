@@ -24,7 +24,6 @@ option (type_url_prefix) = "type.spine3.org";
 option java_package = "org.spine3.[package]";
 option java_outer_classname = "[Outer Class Name]";
 option java_multiple_files = true;
-option java_generate_equals_and_hash = true;
 
 import "google/protobuf/timestamp.proto";
 
@@ -65,3 +64,24 @@ Please use \` \` quotes (as in Markdown) to mark code names in Protobuf document
   // This field contains string representation of `AggregateId`.
   string aggregate_id = 5;
 ````
+# Naming `repeated` and `map` fileds
+Repeated and map fields should be named with singular nouns:
+
+```protobuf
+
+   repeated Item item = 3;
+   map<string, Value> value = 4;
+```
+The generated Java code would then have:
+
+```java
+   List<Item> getItemList() { ... }
+   Builder addItem(Item item) { ... }
+      
+   Value getValueOrThrow(String key) { ... }
+   Value getValueOrDefault(String key) { ... }
+   Builder putValue(String key, Value value) { ... }
+   Builder removeValue(String key) { ... }   
+   
+```
+and other methods that play nicely with singular field names.
