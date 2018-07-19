@@ -1,7 +1,9 @@
 **Table of contents**
 
 * [Javadocs](#javadocs)
-* [Wrapping for ternary operator](#wrapping-for-ternary-operator)
+* [Wrapping](#wrapping)
+	* [Ternary operator](#ternary-operator)
+	* [Builder call chain](#builder-call-chain) 
 * [Static import for String.format()](#static-import-for-stringformat)
 * [Dealing with nulls](#dealing-with-nulls)
 	* [@ParametersAreNonnullByDefault](#parametersarenonnullbydefault)
@@ -26,8 +28,29 @@ We use [Google Style](https://google.github.io/styleguide/javaguide.html) conven
 See [this](https://github.com/SpineEventEngine/core-java/wiki/Javadoc)
 wiki page.
 
-# Wrapping for ternary operator
+# Wrapping 
+
+## Ternary operator
 When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
+
+## Builder call chain
+
+Place the `newBuilder()` call on a new line after the type:
+```java
+CompositeColumnFilter result = CompositeColumnFilter
+        .newBuilder()
+        .addAllFilter(filters)
+        .setOperator(operator)
+        .build();
+```
+This way in Java 11 we'd have a shorter construct with a type clearly visible on the same line:
+
+```java
+var result = CompositeColumnFilter
+        .newBuilder()
+        ...
+        .build();
+```
 
 ```java
 final EntityStorageRecord singleResult = shouldApplyFieldMask 
