@@ -33,6 +33,12 @@ wiki page.
 ## Ternary operator
 When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
 
+```java
+EntityStorageRecord singleResult = shouldApplyFieldMask 
+        ? standStorage.read(singleId, fieldMask) 
+        : standStorage.read(singleId);
+```
+
 ## Builder call chain
 
 Place the `newBuilder()` call on a new line after the type:
@@ -52,11 +58,6 @@ var result = CompositeColumnFilter
         .build();
 ```
 
-```java
-final EntityStorageRecord singleResult = shouldApplyFieldMask 
-                                           ? standStorage.read(singleId, fieldMask) 
-                                           : standStorage.read(singleId);
-```
 # Static import for `String.format()`
 Do use the following syntax for building formatted strings:
 ```java
