@@ -6,8 +6,6 @@
  * Class description goes here.
  *
  * <p>More details on the class.
- *
- * @author John Doe
  */
 ```
 
