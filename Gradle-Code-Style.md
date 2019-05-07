@@ -13,17 +13,16 @@
 ***
 
 Please apply our [Java Code Style](https://github.com/SpineEventEngine/core-java/wiki/Java-Code-Style) (what can be applied to Groovy).  
-There are some extensions, differences and Groovy-specific things described below.
+There are some extensions, differences and Groovy-specific recommendations described below.
 
 ## No semicolons
 Do not use semicolons at the end of a line (they can be used in loops, though).
-The reason: it just looks neat.
 
 ## Use `return` keyword
 Always use `return` keyword to make the code more readable and less error-prone.
 
 ## Use parentheses
-Please use parentheses in top-level expressions: `println("Hello")` instead of `println "Hello"`.  
+Use parentheses in top-level expressions, for example, `println("Hello")` instead of `println "Hello"`.  
 This should be applied to regular methods in plugin classes. Parentheses can be omitted in the `build.gradle` files.
 
 ## No `public` keyword
@@ -39,7 +38,7 @@ class Person {
 }
 ```````
 
-Simply write:
+Write:
 ````````
 class Person {
     String name
