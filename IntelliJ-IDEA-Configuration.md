@@ -1,3 +1,10 @@
+**Table of contents**
+
+ * [Configure `.proto` File Type](#configure-proto-file-type)
+ * [Live Templates](#live-templates)
+ * [Automatic configuration updates](#automatic-configuration-updates)
+ * [Enable Error-Prone Plugin](#enabling-error-prone-plugin)
+
 ## Configure `.proto` File Type
 
 You can create custom file types to enable parsing these files in the editor by defining highlighting schemes for keywords, comments, numbers, etc.  
@@ -26,47 +33,46 @@ Where `PRODUCT` is `IntelliJIdea` or `IdeaIC`, `VERSION` is IntelliJ IDEA versio
 
 ## Live Templates
 
-The templates are available for the repeated patterns. To install the template group please use the provided [`spine.xml`](https://drive.google.com/a/teamdev.com/file/d/0B562RqcmJm7OeEl6ZnAzZmRuaVk/view?usp=sharing) file. It should be copied to the IDEA settings folder (more on that [here](https://www.jetbrains.com/help/idea/sharing-live-templates.html)).
-
-After the installation the IDEA should be restarted. The settings screen will then look like this:
+The templates are available for the repeated patterns. To install the template group:
+1. Copy the provided [`spine.xml`](https://drive.google.com/a/teamdev.com/file/d/0B562RqcmJm7OeEl6ZnAzZmRuaVk/view?usp=sharing) file to the IntelliJ IDEA settings folder. See more on that [here](https://www.jetbrains.com/help/idea/sharing-live-templates.html).
+2. Restart IntelliJ IDEA and make sure the settings screen looks the following way:
 ![IDEA `spine` group](https://docs.google.com/uc?id=0B562RqcmJm7OdlFwV19uNFJMMHc)
 
 ## Automatic configuration updates
 
-All Spine projects use the same code style settings, inspection profiles etc. The manual updating of these files after a change in a project is time consuming. There is the script, `core-java/config/update-spine-config`, which solves the problem and updates required files automatically.
+All Spine projects use the same code style settings, inspection profiles, and so on. Updating these files manually after making changes to the project is time-consuming. To solve the problem and update the required file automatically, use the following script: 
+`core-java/config/update-spine-config`
 
 ### The script usage
-E.g. you want to update configuration for `SpineEventEngine/tools`:
+If you want to update configuration for `SpineEventEngine/tools`:
 
 1. Copy the `core-java/config/update-spine-config.sh` or `*.bat` to `.../IdeaProjects/tools/config`.
-2. (Optional): change the list of files, which you want to update. By default it updates `.idea/` configuration and the contents of `scripts/` folder.
+2. (Optional): change the list of files which you want to update. By default, it updates `.idea/` configuration and the contents of `scripts/` folder.
 3. Execute the script, which does the following:
     1. Replaces files by the corresponding ones from `core-java`.
     2. If there are differences after the replacement, executes the following steps.
-    3. Creates a new branch.
-    4. Creates a commit with the updated files.
-    5. Pushes the commit.
-4. Manually create a pull request for the changes.
+    2.1 Creates a new branch.
+    2.2 Creates a commit with the updated files.
+    2.3 Pushes the commit.
+4. Manually create a new pull request for the changes.
 
-## Enable Error Prone
+## Enable Error-Prone Plugin
 
-### Installing Plug-in
-1. Start IDEA and open the Plugins dialog.
-2. Click the button “Browse repositories”, choose the category `Build`.
-3. Find the “Error-prone Compiler Integration” plugin.
-4. Right-click and choose “Download and install”.
+### Installing the Plug-in
+1. Start IntelliJ IDEA and open the **Plugins** dialog.
+2. Click the **Browse repositories **button and choose the `Build` category.
+3. Find the **Error-prone Compiler Integration** plugin area.
+4. Right-click and choose **Download and install**. The IDE will restart after you close the dialogs.
 
-The IDE will restart after you close the dialogs.
+### Selecting a Compiler
 
-### Selecting Compiler
-
-1. Open Settings (if under macOS, Preferences) dialog. 
-2. Select Compiler | Java Compiler | Use compiler: Javac with error-prone.
-3. Make sure that Compiler | Use external build is NOT selected.
+1. In IntelliJ IDEA, open the Settings dialog or Preferences dialog in Mac OSx.
+2. Select **Compiler | Java Compiler | Use compiler: Javac with error-prone**.
+3. Make sure that **Compiler | Use external build** is NOT selected.
 
 ### Exclude `generated` files
 
-Add the following option to the “Additional command line parameters” field of the Compiler | Java Compiler dialog:
+In a **Compiler | Java Compiler** dialog, add the following option to the **Additional command line parameters** field:
 
 ```bash
 -XepExcludedPaths:.*/generated/.*
