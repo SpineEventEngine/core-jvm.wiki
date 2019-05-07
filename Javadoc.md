@@ -13,13 +13,13 @@
 
 Warnings produced during documentation generation may cause a mistakes in Javadocs. It's the sign to check the documentation correctness.
 
-Analyze a Javadoc warnings, if any. It either can improve your understanding of the Javadoc syntax or indicate an outdated links or something else. So do not ignore the warnings blindly.
+Analyze a Javadoc warnings, if any. It either can improve your understanding of the Javadoc syntax or indicate outdated links or something else. This is why it is important to pay attention to these warnings.
 
-### Javadocs should not introduce a new imports ###
+### Javadocs should not introduce new imports ###
 
-It pollutes implicit class dependencies. Keep imports clean using a fully qualified names.
+It pollutes implicit class dependencies. Keep imports clean using fully qualified names.
 
-For example, if you link `Foo` class in a Javadocs, that does not appear explicitly in the code, don't write a Javadocs in the following manner:
+For example, if you link `Foo` class in a Javadocs, which does not appear explicitly in the code, don't write a Javadocs in the following manner:
 
 ```java
 package com.example.foo;
@@ -85,7 +85,7 @@ class Derived extends Base {
 }
 ```
 
-If you want pay attention at the `Base` constructor doc, do it in this or similar ways: 
+If you want to attract  attention to  the `Base` constructor doc, do it in this or similar ways: 
 
 ```java
 class Base {
@@ -106,7 +106,7 @@ class Derived extends Base {
 Use `@code` instead.
 In particular, it relates to primitives or literals like `null`, `true`, `false`.
 
-This Javadoc is correct:
+The following Javadoc is correct:
 
 ```java
 /** Returns {@code true} if some condition... */
