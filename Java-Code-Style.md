@@ -20,18 +20,15 @@
 
 ***
 
-We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with...
-* 4 spaces (instead of 2) for indentation;
-* other extensions and changes described in the sections below. 
+We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with 4 spaces (instead of 2) for indentation. Other extensions and changes described below. 
 
 # Javadocs
-See [this](https://github.com/SpineEventEngine/core-java/wiki/Javadoc)
-wiki page.
+See [Javadoc](https://github.com/SpineEventEngine/core-java/wiki/Javadoc) page for details.
 
 # Wrapping 
 
 ## Ternary operator
-When wrapped the ternary operator should have `?` and `:` starting lines with options. This way they look like bullet items in a list:
+When wrapped, the ternary operator should have `?` and `:` starting lines with options. This way they look like a bulleted list:
 
 ```java
 EntityStorageRecord singleResult = shouldApplyFieldMask 
@@ -59,14 +56,14 @@ var result = CompositeColumnFilter
 ```
 
 # Static import for `String.format()`
-Do use the following syntax for building formatted strings:
+Use the following syntax for building formatted strings:
 ```java
 import static java.lang.String.format;
 ...
 
    final String msg = format("Missing event handler for event class %s", eventClass);
 ```
-This makes the code more compact. And we don't really need to read the text `String` twice on a line.
+This makes the code more compact, and we don't need to read the text `String` twice on a line.
 
 # Dealing with `null`s
 
@@ -82,7 +79,7 @@ If it is needed to pass `null` to some method in tests, use `Tests.<T>nullRef()`
 ## Checking multiple parameters with `checkNotNull()`
 Non-nullity of parameters should be checked in `public` and `protected` methods to catch incorrect use of the API as early as possible.
 
-If a method accepts two or more parameters that cannot be `null` we call `Preconditions.checkNotNull()` in the order of parameters. `checkNotNull()` must be statically imported:
+If a method accepts two or more parameters that cannot be `null`, we call `Preconditions.checkNotNull()` in the order of parameters. `checkNotNull()` must be statically imported:
 
 `````java
     protected void dispatch(Message message, CommandContext context) {
@@ -93,7 +90,7 @@ If a method accepts two or more parameters that cannot be `null` we call `Precon
 ````` 
 
 ## Check `null` state with `checkNotNull()`
-By convention checking nullity of a state should be done via `checkNotNull()`, not via `checkState()`. For example, a `Product.Builder`’s method `build()` should look like this: 
+By convention, checking nullity of a state should be done via `checkNotNull()`, not via `checkState()`. For example, a `Product.Builder`’s method `build()` should look like this: 
 
 ``````java
     ...
@@ -106,14 +103,14 @@ By convention checking nullity of a state should be done via `checkNotNull()`, n
 ``````
 
 # Returning immutable collections
-If a method returns a collection it must be immutable. Prefer those provided by Guava.
+If a method returns a collection, it must be immutable. Use those provided by Guava.
 
 # API for tests
 If you *really* need to call some non-public method in tests, add a method wrapper with the access modifier you need.  
 This method must:
 
 * have `@VisibleForTesting` annotation (this means that the method is only for tests);  
-* have the same name as the needed method + `forTest` suffix;  
+* have the same name as the method of interest + `forTest` suffix;  
 * not perform any complex actions, just calling the needed method is the best;  
 * have a Javadoc stating that this method is provided only for testing, and what method does it wrap.  
 
@@ -148,13 +145,12 @@ The example:
 Use `org.mockito.ArgumentMatchers` instead.
 
 # Suppress `unchecked` warnings using annotation
-Please suppress `unchecked` warnings via annotation (not via comments, as it's also allowed by IntelliJ IDEA). 
-Gradle doesn't see suppressions made via comments, which generates warnings in the build logs.
+Suppress `unchecked` warnings via standardized `@SuppressWarnings` annotation only instead of IntelliJ IDEA-specific //noinspection suppression style. We want to keep code compliant with any tool, not just with IntelliJ IDEA.
 
-Please do not forget to provide a comment, why a suppression is valid.
+Note: Always comment on why a specific suppression is valid.
 
 # Comment separators for sections of the class
-Please use such comment separators if you need to split a class into sections:
+Use such comment separators if you need to split a class into sections:
 
 ``````java
 /*
@@ -163,4 +159,4 @@ Please use such comment separators if you need to split a class into sections:
 ``````
 
 Such comments are not collapsed in the IDE, so you can collapse all code blocks in the class and still see the comment separators, which is quite convenient.  
-Typically, the comment separators are useful in big test classes. Please notice that it is better to perform some refactoring instead of splitting a big production class into sections (for example, move members to other classes).
+Typically, the comment separators are useful in big test classes. We recommend to perform some refactoring instead of splitting a big production class into sections.
