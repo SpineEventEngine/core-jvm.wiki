@@ -3,7 +3,7 @@ Welcome to the core-java wiki!
 If you plan to contribute to... 
 
 ### Spine development
-Please read the [[Starter Guide Page|Spine-Developer-Starter-Guide]].
+Please read the [[Starter Guide Page|Spine-Committer-Starter-Guide]].
 
 ### Wiki pages
 
