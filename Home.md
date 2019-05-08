@@ -5,18 +5,18 @@ Welcome to the core-java wiki!
 This wiki space provides some information which you may find useful when contributing to Spine framework development.
 
 **Table of contents**
-* [Build Artifacts](https://github.com/SpineEventEngine/core-java/wiki/Build-Artifacts)
-* [Development Process](https://github.com/SpineEventEngine/core-java/wiki/Development-Process)
-* [Gradle Code Style](https://github.com/SpineEventEngine/core-java/wiki/Gradle-Code-Style)
-* [Javadoc](https://github.com/SpineEventEngine/core-java/wiki/Javadoc)
-* [Protobuf Code Style](https://github.com/SpineEventEngine/core-java/wiki/Protobuf-Code-Style)
-* [Spine Committer Style Guide](https://github.com/SpineEventEngine/core-java/wiki/Spine-Committer-Starter-Guide)
-* [Using Gradle Snapshots](https://github.com/SpineEventEngine/core-java/wiki/Using-Gradle-Snapshots)
-* [Validating Builders Generation](https://github.com/SpineEventEngine/core-java/wiki/Validating-Builders-Generation)
-* [VCS Conventions](https://github.com/SpineEventEngine/core-java/wiki/VCS-Conventions)
+* [[Build Artifacts|Build-Artifacts]]
+* [[Development Process|Development-Process]]
+* [[Gradle Code Style|Gradle-Code-Style]]
+* [[Javadoc|Javadoc]]
+* [[Protobuf Code Style|Protobuf-Code-Style]]
+* [[Spine Committer Getting Started Guide|Spine-Committer-Getting-Started-Guide]]
+* [[Using Gradle Snapshots|Using-Gradle-Snapshots]]
+* [[Validating Builders Generation|Validating-Builders-Generation]]
+* [[VCS Conventions|VCS-Conventions]]
 
 ### Spine development details
-For details on Spine development recommendations, refer to the [[Spine Committer Guide|Spine-Committer-Starter-Guide]].
+For details on Spine development recommendations, refer to the [[Spine Committer Getting Started Guide|Spine-Committer-Getting-Started-Guide]].
 
 ### Editing core-java wiki pages
 To edit the wiki pages and contribute to the current space content: 
