@@ -1,4 +1,4 @@
-By default, Gradle build does not support snapshots. If you want to use snapshot Spine build, you should adjust your build scripts to contain the following setup. 
+By default, Gradle build does not support snapshots. If you want to use snapshot Spine build, your build scripts need to have the following setup. 
 
 #### Zero amount of seconds for caching
 > ```        
