@@ -16,7 +16,7 @@ This wiki space provides some information which you may find useful when contrib
 * [VCS Conventions](https://github.com/SpineEventEngine/core-java/wiki/VCS-Conventions)
 
 ### Spine development details
-For details on Spine development recommendations, refer to the [[Starter Guide Page|Spine-Committer-Starter-Guide]].
+For details on Spine development recommendations, refer to the [[Spine Committer Guide|Spine-Committer-Starter-Guide]].
 
 ### Editing core-java wiki pages
 To edit the wiki pages and contribute to the current space content: 
