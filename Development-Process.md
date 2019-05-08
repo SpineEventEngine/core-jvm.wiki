@@ -49,7 +49,8 @@ Each pull request **must** have a descent description:
 * the expected behavior after the change and optionally, some code snippets;
 * (optional) dependency updates, increased versions of the framework, etc.
 
-Note: The description is later used to compose the product Release Notes. This is why it is important to keep it detailed.
+### Note
+The description is later used to compose the product Release Notes. This is why it is important to keep it detailed.
 
 **Work-in-progress for Pull Requests**
 
