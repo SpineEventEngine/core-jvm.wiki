@@ -1,3 +1,5 @@
+Apply our [Java Code Style](https://github.com/SpineEventEngine/core-java/wiki/Java-Code-Style) in terms of what can be applied to Groovy. Some extensions, differences, and Groovy-specific recommendations are described below.
+
 **Table of contents**
 
  * [No semicolons](#no-semicolons)
@@ -12,8 +14,6 @@
 
 ***
 
-Please apply our [Java Code Style](https://github.com/SpineEventEngine/core-java/wiki/Java-Code-Style) (what can be applied to Groovy).  
-There are some extensions, differences and Groovy-specific recommendations described below.
 
 ## No semicolons
 Do not use semicolons at the end of a line (they can be used in loops, though).
