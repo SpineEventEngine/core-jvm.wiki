@@ -3,7 +3,7 @@ Spine uses Gradle project build system.
 
 ### Gradle Configuration
 
-1. Checkout and open the project.
+1. Check out and open the project.
 2. Sync Gradle. 
 Wait for Maven repositories to be updated and indexes downloaded and built.
 3. Build the project.
