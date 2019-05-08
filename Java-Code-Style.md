@@ -147,7 +147,9 @@ Use `org.mockito.ArgumentMatchers` instead.
 # Suppress `unchecked` warnings using annotation
 Suppress `unchecked` warnings via standardized `@SuppressWarnings` annotation only instead of IntelliJ IDEA-specific //noinspection suppression style. We want to keep code compliant with any tool, not just with IntelliJ IDEA.
 
-Note: Always comment on why a specific suppression is valid.
+### Note 
+
+Always comment on why a specific suppression is valid.
 
 # Comment separators for sections of the class
 Use such comment separators if you need to split a class into sections:
