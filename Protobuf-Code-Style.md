@@ -64,24 +64,12 @@ Please use \` \` quotes (as in Markdown) to mark code names in Protobuf document
   // This field contains string representation of `AggregateId`.
   string aggregate_id = 5;
 ````
-# Naming `repeated` and `map` fileds
-Repeated and map fields should be named with singular nouns:
+# Naming `repeated` and `map` fields
+Repeated and map fields should be plural. This complies with [Google style requirements for Cloud API](https://cloud.google.com/apis/design/naming_convention#repeated_field_names).
 
 ```protobuf
 
-   repeated Item item = 3;
-   map<string, Value> value = 4;
+   repeated Item items = 3;
+   map<string, Value> values = 4;
 ```
-The generated Java code would then have:
 
-```java
-   List<Item> getItemList() { ... }
-   Builder addItem(Item item) { ... }
-      
-   Value getValueOrThrow(String key) { ... }
-   Value getValueOrDefault(String key) { ... }
-   Builder putValue(String key, Value value) { ... }
-   Builder removeValue(String key) { ... }   
-   
-```
-and other methods that play nicely with singular field names.
