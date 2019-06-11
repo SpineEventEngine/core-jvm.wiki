@@ -48,9 +48,9 @@ message SearchResponse {
 
   // Nested type is declared after the field of its type.
   message Result {
-    string url = 1;
-    string title = 2;
-    repeated string snippets = 3;
+      string url = 1;
+      string title = 2;
+      repeated string snippets = 3;
   }
 }
 ````
