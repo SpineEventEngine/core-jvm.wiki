@@ -51,17 +51,17 @@ message SearchResponse {
   message Result {
       string url = 1;
       string title = 2;
-      repeated string snippets = 3;
+      repeated string snippet = 3;
   }
 }
 ````
 
-In case there are several nested-typed fields , the nested type itself is declared after the first field occurrence.
+In case there are several nested-typed fields, the nested type itself is declared after the first field occurrence.
 
 # Code in Prototobuf documentation and GitHub comments
 Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
 
-````java
+````protobuf
   // This field contains string representation of `AggregateId`.
   string aggregate_id = 5;
 ````
@@ -88,13 +88,14 @@ The generated Java code would then have:
 ```
 and other methods that play nicely with singular field names.
 
-This rule contradicts with [Google style requirements for Cloud API](https://cloud.google.com/apis/design/naming_convention#repeated_field_names) 
-which _requires_ that maps and repeated fields are named after plural nouns.
-
-Knowing this, we still recommend singular because of the following.
-With singular API of the generated code API is closer to real English.
-For new code and code related to Domain-Driven Design this is far more important
-than consistency with Google Cloud API, which in a Spine-based project is accessed
-by minority of developers. Also the framework aims to isolate infrastructure-related
-aspects like Cloud environment or storage, so most of the developers won't deal with 
-the naming inconsistency anyway.
+> **NOTE**: This rule contradicts with the [Google Cloud API Naming Conventions](https://cloud.google.com/apis/design/naming_convention#repeated_field_names) 
+> which _requires_ that maps and repeated fields **must** be named after plural nouns.
+> 
+> Knowing this, we still recommend singular because of the following.
+> The code generated for a `repeated` or a `map` field named after a singular noun is closer to real English.
+> For new code and the code related to Domain-Driven Design this is far more important than consistency
+> with the Google Cloud API.
+> Since the framework isolates the infrastructure aspects (such as cloud environment or
+> storage), the Cloud API is going to accessed by minority of developers of a Spine-based project. 
+> Most of the developers of such a project won't face the naming inconsistency, 
+> while enjoying better pronounced API of their domain.
