@@ -4,7 +4,7 @@
 * [File header](#file-header)
 * [Nested types declaration](#nested-types-declaration)
 * [Code in Prototobuf documentation and GitHub comments](#code-in-prototobuf-documentation-and-github-comments)
-
+* [Naming `repeated` and `map` fields](#naming-repeated-and-map-fields)
 ***
 
 # General Rules
