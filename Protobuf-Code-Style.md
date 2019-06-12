@@ -8,7 +8,8 @@
 ***
 
 # General Rules
-* 4 spaces (instead of 2) for indentation;
+* *4 spaces* (instead of 2) for indentation —
+  we want it less dense and inline with Java indentation.
 * 120 characters right margin (instead of 80 or 100);
 
 # File header
@@ -65,11 +66,35 @@ Please use \` \` quotes (as in Markdown) to mark code names in Protobuf document
   string aggregate_id = 5;
 ````
 # Naming `repeated` and `map` fields
-Repeated and map fields should be plural. This complies with [Google style requirements for Cloud API](https://cloud.google.com/apis/design/naming_convention#repeated_field_names).
+Repeated and map fields should be singular. 
+
+Repeated and map fields should be named with singular nouns:
 
 ```protobuf
-
-   repeated Item items = 3;
-   map<string, Value> values = 4;
+   repeated Item item = 3;
+   map<string, Value> value = 4;
 ```
+The generated Java code would then have:
 
+```java
+   List<Item> getItemList() { ... }
+   Builder addItem(Item item) { ... }
+      
+   Value getValueOrThrow(String key) { ... }
+   Value getValueOrDefault(String key) { ... }
+   Builder putValue(String key, Value value) { ... }
+   Builder removeValue(String key) { ... }   
+   
+```
+and other methods that play nicely with singular field names.
+
+This rule contradicts with [Google style requirements for Cloud API](https://cloud.google.com/apis/design/naming_convention#repeated_field_names) 
+which _requires_ that maps and repeated fields are named after plural nouns.
+
+Knowing this, we still recommend singular because of the following.
+With singular API of the generated code API is closer to real English.
+For new code and code related to Domain-Driven Design this is far more important
+than consistency with Google Cloud API, which in a Spine-based project is accessed
+by minority of developers. Also the framework aims to isolate infrastructure-related
+aspects like Cloud environment or storage, so most of the developers won't deal with 
+the naming inconsistency anyway.
