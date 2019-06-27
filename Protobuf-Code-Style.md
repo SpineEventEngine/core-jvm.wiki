@@ -2,6 +2,7 @@
 
 * [General Rules](#general-rules)
 * [File header](#file-header)
+* [API documentation](#api-documentation)
 * [Nested types declaration](#nested-types-declaration)
 * [Code in Prototobuf documentation and GitHub comments](#code-in-prototobuf-documentation-and-github-comments)
 * [Naming `repeated` and `map` fields](#naming-repeated-and-map-fields)
@@ -36,6 +37,37 @@ Note that the `type_url_prexix` option goes immediately before the `java_package
 Imports of Google Protobuf types should be grouped together after the section with options. Allow one empty line before this group.
 
 Spine-related imports should follow after an empty line break.
+
+# API documentation
+
+If a documentation of a type or a field fits into one paragraph, do NOT add an empty line after the paragraph.
+
+```proto
+// This is now to document a proto type description of which
+// fits into one paragraph.
+message OneParaExample {
+
+    // Contains important details about the foo.
+    string foo = 1;
+}
+```
+If a field or a message requires two or more paragraphs, the text should end with an empty line.
+
+```proto
+// Demonstrates how to document API with larger pieces of text.
+//
+// Such docs may give examples or extend the brief information given in the first paragraph.
+//
+message TwoParaExample {
+
+   // This field requires more explanation.
+   //
+   // It could be this, and it could be that. Have empty line in such a text.
+   //
+   uint32 bar = 2;
+}
+``` 
+
 
 # Nested types declaration
 
