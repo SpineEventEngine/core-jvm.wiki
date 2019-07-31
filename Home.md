@@ -9,7 +9,6 @@ This wiki space provides some information which you may find useful when contrib
 * [[Development Process|Development-Process]]
 * [[Gradle Code Style|Gradle-Code-Style]]
 * [[IntelliJ IDEA Configuration|IntelliJ-IDEA-Configuration]]
-* [[IntelliJ IDEA Configuration|IntelliJ-IDEA-Configuration]]
 * [[Java Code Style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
 * [[Protobuf Code Style|Protobuf-Code-Style]]
