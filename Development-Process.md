@@ -6,7 +6,7 @@
 * [Pull Requests](#pull-requests)
 
 
-### Branching
+## Branching
 
 Here are our branching requirements: 
 * `master` is always a production-ready branch;
@@ -14,7 +14,7 @@ Here are our branching requirements:
 
 Generally, each feature branch should be based on `master` to make the merge commits clear. Creation of the feature branch on top of another feature branch should be avoided.
 
-### Versioning
+## Versioning
 
 Typically the framework is released every minor version. E.g. `0.6.0` is a release version.
 The second-minor version is considered a snapshot. E.g. `0.6.1-SNAPSHOT` is not a release but an ongoing development version.
@@ -30,9 +30,9 @@ The CI server is configured to publish the new artifacts from the `master` branc
 The artifacts built basing on the feature branches **must not** be published.
 
 
-### Pull Requests
+## Pull Requests
 
-**Workflow**
+### Workflow
 
 1. Once the change is assumed ready-to-merge, a pull request from the feature branch to `master` is created.
 2. One of the team members is set to be a **reviewer**; the author of the pull request is set to the **assignee**.
@@ -40,7 +40,7 @@ The artifacts built basing on the feature branches **must not** be published.
 4. During the review process, there may be several iterations of the author's changes and the reviewer's comments. Use GitHub "Request review" button to notify the reviewer. If the process lasts longer than one round, use "Re-request review" button.
 6. As soon as the changes are reviewed and pass the automated checks, the assignee becomes responsible for merging the changes and deleting the feature branch. No stale or outdated branches should remain. 
 
-**Providing Description for a Pull Request**
+### Providing Description for a Pull Request
 
 Each pull request **must** have a decent description: 
 
@@ -49,13 +49,11 @@ Each pull request **must** have a decent description:
 * the expected behavior after the change and optionally, some code snippets;
 * (optional) dependency updates, increased versions of the framework, etc.
 
-### Note
-The description is later used to compose the product Release Notes. This is why it is important to keep it detailed.
+> **Note:** The description is later used to compose the product Release Notes. This is why it is important to keep it detailed.
 
-**Work-in-progress for Pull Requests**
+### Work-in-progress for Pull Requests
 
-In some cases, the PR is used to present an incomplete piece of code and discuss it with the team members. GitHub code review tool is then used as a flexible communication tool, allowing to keep the comments right next to the codebase. 
+In some cases, the PR is used to present an incomplete piece of code and discuss it with the team members. 
+GitHub code review tool is then used as a flexible communication tool, allowing to keep the comments right next to the codebase. 
 
-The `WIP` label should be applied to the pull requests like this.
-
-If you are on early stages of the feature and it’s really far from being ready for review, you may use [draft pull requests](https://github.blog/2019-02-14-introducing-draft-pull-requests/).
+If you are on early stages of the feature, and it’s really far from being ready for review, please may use [draft pull requests](https://github.blog/2019-02-14-introducing-draft-pull-requests/).
