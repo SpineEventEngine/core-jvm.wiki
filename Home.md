@@ -16,9 +16,6 @@ This wiki space provides some information which you may find useful when contrib
 * [[Javadoc|Javadoc]]
 * [[Validating Builders Generation|Validating-Builders-Generation]]
 
-### Spine development details
-For details on Spine development recommendations, refer to the [[Committer Guide|Committer-Guide]].
-
 ### Editing core-java wiki pages
 To edit the wiki pages and contribute to the current space content: 
 1. Install a user browser script plugin to customize wiki pages look and features:
