@@ -1,5 +1,3 @@
-# Pull Requests
-
 ## Workflow
 
 1. Once the change is assumed ready-to-merge, a pull request from the feature branch to `master` is created.
