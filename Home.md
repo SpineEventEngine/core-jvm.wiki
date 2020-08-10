@@ -1,11 +1,10 @@
+Welcome to the Spine Committer documentation!
 
-
-Welcome to the core-java wiki!
-
-This wiki space provides some information which you may find useful when contributing to Spine framework development.
+This wiki space provides some information which you may find useful when contributing to the framework development.
 
 **Table of contents**
 * [[Build Artifacts|Build-Artifacts]]
+* [[Branching|Branching]]
 * [[Development Process|Development-Process]]
 * [[Gradle Code Style|Gradle-Code-Style]]
 * [[IntelliJ IDEA Configuration|IntelliJ-IDEA-Configuration]]
