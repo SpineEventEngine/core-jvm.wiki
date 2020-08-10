@@ -1,5 +1,3 @@
-# Branching
-
 Here are our branching requirements: 
   * `master` is always a production-ready branch;
   * every change to the codebase is made through a separate feature branch.
