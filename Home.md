@@ -6,7 +6,7 @@ This wiki space provides some information which you may find useful when contrib
 * [[Build Artifacts|Build-Artifacts]]
 * [[Branching|Branching]]
 * [[Publishing|Publishing]]
-* [[Development Process|Development-Process]]
+* [[Pull Requests|Pull-Requests]]
 * [[Gradle Code Style|Gradle-Code-Style]]
 * [[IntelliJ IDEA Configuration|IntelliJ-IDEA-Configuration]]
 * [[Java Code Style|Java-Code-Style]]
@@ -15,7 +15,6 @@ This wiki space provides some information which you may find useful when contrib
 * [[Committer Guide|Committer-Guide]]
 * [[Using Gradle Snapshots|Using-Gradle-Snapshots]]
 * [[Validating Builders Generation|Validating-Builders-Generation]]
-* [[VCS Conventions|VCS-Conventions]]
 
 ### Spine development details
 For details on Spine development recommendations, refer to the [[Committer Guide|Committer-Guide]].
