@@ -5,6 +5,7 @@ This wiki space provides some information which you may find useful when contrib
 **Table of contents**
 * [[Build Artifacts|Build-Artifacts]]
 * [[Branching|Branching]]
+* [[Publihsing|Publishing]]
 * [[Development Process|Development-Process]]
 * [[Gradle Code Style|Gradle-Code-Style]]
 * [[IntelliJ IDEA Configuration|IntelliJ-IDEA-Configuration]]
