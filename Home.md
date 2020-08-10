@@ -12,13 +12,13 @@ This wiki space provides some information which you may find useful when contrib
 * [[Java Code Style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
 * [[Protobuf Code Style|Protobuf-Code-Style]]
-* [[Spine Committer Getting Started Guide|Spine-Committer-Getting-Started-Guide]]
+* [[Committer Guide|Committer-Guide]]
 * [[Using Gradle Snapshots|Using-Gradle-Snapshots]]
 * [[Validating Builders Generation|Validating-Builders-Generation]]
 * [[VCS Conventions|VCS-Conventions]]
 
 ### Spine development details
-For details on Spine development recommendations, refer to the [[Spine Committer Getting Started Guide|Spine-Committer-Getting-Started-Guide]].
+For details on Spine development recommendations, refer to the [[Committer Guide|Committer-Guide]].
 
 ### Editing core-java wiki pages
 To edit the wiki pages and contribute to the current space content: 
