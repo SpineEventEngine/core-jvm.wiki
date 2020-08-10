@@ -7,12 +7,12 @@ This wiki space provides some information which you may find useful when contrib
 * [[Branching|Branching]]
 * [[Publishing|Publishing]]
 * [[Pull Requests|Pull-Requests]]
+* [[Shared configuration|Shared-configuration]]
 * [[Gradle Code Style|Gradle-Code-Style]]
 * [[IntelliJ IDEA Configuration|IntelliJ-IDEA-Configuration]]
 * [[Java Code Style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
 * [[Protobuf Code Style|Protobuf-Code-Style]]
-* [[Committer Guide|Committer-Guide]]
 * [[Using Gradle Snapshots|Using-Gradle-Snapshots]]
 * [[Validating Builders Generation|Validating-Builders-Generation]]
 
