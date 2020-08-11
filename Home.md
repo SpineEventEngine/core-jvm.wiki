@@ -1,3 +1,11 @@
+The Spine Committer documentation is being migrated to [new location](https://github.com/SpineEventEngine/SpineEventEngine.github.io/wiki/).
+
+If you experience a broken link under this wiki, it's likely that the page has been already moved.
+
+This Wiki will be deleted when the migration to [Wiki](https://github.com/SpineEventEngine/SpineEventEngine.github.io/wiki/) of SpineEventEngine.github.io is finished.
+
+***
+
 Welcome to the Spine Committer documentation!
 
 This wiki space provides some information which you may find useful when contributing to the framework development.
