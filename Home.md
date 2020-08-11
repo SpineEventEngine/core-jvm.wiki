@@ -15,6 +15,7 @@ This wiki space provides some information which you may find useful when contrib
 * [[IntelliJ IDEA configuration|IntelliJ-IDEA-configuration]]
 * [[Branching|Branching]]
 * [[Pull Requests|Pull-Requests]]
+* [[Versioning|Versioning]]
 * [[Publishing|Publishing]]
 * [[Build Artifacts|Build-Artifacts]]
 * [[Using Gradle|Using-Gradle]]
